@@ -102,7 +102,13 @@ for (const entry of namespaces.values()) {
     else stats.fromRepo += 1
     if (value.plural === true) stats.plural += 1
     const reference = value.variants.installed ?? value.variants.repo
-    if (value.variants.app !== undefined && reference !== undefined && reference !== value.variants.app) {
+    // Различие только в регистре («Agent Team» → «Agent team») — это не новая
+    // формулировка: перевод не меняется, и показывать такой ключ в дельте
+    // незачем. Иначе устаревший снимок CLI вечно держит ключи в дельте.
+    const caseOnly = reference !== undefined
+      && value.variants.app !== undefined
+      && reference.trim().toLowerCase() === value.variants.app.trim().toLowerCase()
+    if (value.variants.app !== undefined && reference !== undefined && reference !== value.variants.app && !caseOnly) {
       value.wordingChangedFrom = reference
       stats.wordingChanged += 1
     }

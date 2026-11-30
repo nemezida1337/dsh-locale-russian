@@ -8,7 +8,7 @@
  *   node tools/extract-asar.mjs --asar "/Applications/DeepSeek Harness.app/Contents/Resources/app.asar" \
  *     --out .app-packages [--prefix dsh/node_modules/@deepseek-ai]
  */
-import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, statSync } from 'node:fs'
 import { createArgs } from './lib/cli.mjs'
 import { dirname, resolve, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -52,6 +52,12 @@ function readArchived(node) {
 }
 
 let extracted = 0
+// Каталог вычищается перед распаковкой: пакеты переименовывают (agent-team →
+// task-board), и оставшаяся с прошлого раза копия перекрывала новый перевод
+// при сборке словаря — старый английский «побеждал» новый.
+if (existsSync(outDir)) rmSync(outDir, { recursive: true, force: true })
+mkdirSync(outDir, { recursive: true })
+
 const packages = new Set()
 for (const [path, node] of walk(header)) {
   if (!path.startsWith(`${prefix}/`)) continue

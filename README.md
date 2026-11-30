@@ -64,7 +64,7 @@ dsh plugin --profile web add dsh-locale-russian
 
 ## Что нового
 
-**0.26.1 — строки DSH 0.2.2-rc.5 и Windows-фикс:** новые строки Forge, веб-поиска, настроек и импорта чатов; движок на Windows теперь ставится как `gigastt.exe`. Предыдущее: **0.26.0 — уведомления об обновлениях:** тихий чип в углу с версией, «что нового / что починилось / безопасность», отложить или пропустить версию и обновление через штатный plugin-manager DSH. Плюс накопленные хотфиксы recovery, слияния, настроек и безопасности.
+**0.26.2 — доска задач и чистка инструментов:** строки 0.2.2-rc.5, переименование «Agent team» → «Task board», исправлена распаковка пакетов с переименованием. Ранее: **0.26.1 — строки DSH 0.2.2-rc.5 и Windows-фикс:** новые строки Forge, веб-поиска, настроек и импорта чатов; движок на Windows теперь ставится как `gigastt.exe`. Предыдущее: **0.26.0 — уведомления об обновлениях:** тихий чип в углу с версией, «что нового / что починилось / безопасность», отложить или пропустить версию и обновление через штатный plugin-manager DSH. Плюс накопленные хотфиксы recovery, слияния, настроек и безопасности.
 
 **0.25.0 — скорость, динамические словари и совместимость с DSH 0.2.2.**
 
@@ -131,7 +131,7 @@ npx dsh-locale-russian-install --desktop
 
 **Без терминала:** включите «Пользовательские рынки плагинов» на странице «Плагины», откройте вкладку «Обзор» → «Источники индексов», добавьте адрес `https://nemezida1337.github.io/dsh-locale-russian/index.json` и установите пакет из «Обзора».
 
-**Вручную:** добавьте `"dsh-locale-russian": "^0.26.1"` в `~/.dsh/profiles/desktop/package.json` и `dsh-locale-russian` в его `dsh.profile.bundles`, затем выполните `pnpm add dsh-locale-russian` в каталоге профиля. pnpm лежит внутри приложения: `…/DeepSeek Harness.app/Contents/Resources/runtime/primary-runtime/dependencies/pnpm/bin/pnpm.mjs`.
+**Вручную:** добавьте `"dsh-locale-russian": "^0.26.2"` в `~/.dsh/profiles/desktop/package.json` и `dsh-locale-russian` в его `dsh.profile.bundles`, затем выполните `pnpm add dsh-locale-russian` в каталоге профиля. pnpm лежит внутри приложения: `…/DeepSeek Harness.app/Contents/Resources/runtime/primary-runtime/dependencies/pnpm/bin/pnpm.mjs`.
 
 **Строкой патча** — когда нужна живая рабочая копия: возьмите копию репозитория в постоянное место и добавьте в `~/.dsh/profiles/desktop/cordis.patch.yml`, сохранив остальные записи:
 

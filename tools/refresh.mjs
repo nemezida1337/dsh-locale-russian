@@ -93,7 +93,11 @@ for (const [namespace, entry] of Object.entries(inventory.namespaces)) {
       missingKeys.push(`${namespace}/${key}`)
       continue
     }
-    if (value.wordingChangedFrom !== undefined && translatedFrom[`${namespace}\u0000${key}`] !== value.en) {
+    const marked = translatedFrom[`${namespace}\u0000${key}`]
+    // Регистр не меняет смысл строки: «Team» и «team» — один и тот же перевод.
+    const sameWording = typeof marked === 'string'
+      && marked.trim().toLowerCase() === value.en.trim().toLowerCase()
+    if (value.wordingChangedFrom !== undefined && !sameWording && marked !== value.en) {
       rewordedKeys.push(`${namespace}/${key}`)
     }
   }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T07:02:35.636Z",
+  "generatedAt": "2026-11-30T07:05:26.832Z",
   "sources": {
     "app": {
       "present": true,
@@ -17,11 +17,11 @@
   "stats": {
     "namespaces": 79,
     "keys": 4492,
-    "fromApp": 4269,
+    "fromApp": 4255,
     "fromInstalled": 150,
-    "fromRepo": 73,
+    "fromRepo": 87,
     "plural": 256,
-    "wordingChanged": 104
+    "wordingChanged": 87
   },
   "namespaces": {
     "account.notifications": {
@@ -137,7 +137,6 @@
     "agent-team": {
       "sources": [
         "dsh-client-ui-agent-team",
-        "dsh-experimental-client-ui-agent-team",
         "packages/experimental/client-ui-agent-team/src/client/locales.ts"
       ],
       "presentIn": [
@@ -154,7 +153,7 @@
         "blockedBy": {
           "en": "Blocked by",
           "zh": "依赖",
-          "origin": "app",
+          "origin": "repo",
           "context": "dsh-client-ui-agent-team"
         },
         "command.done": {
@@ -190,7 +189,7 @@
         "current": {
           "en": "Current chat",
           "zh": "当前会话",
-          "origin": "app",
+          "origin": "repo",
           "context": "dsh-client-ui-agent-team"
         },
         "disable.cancel": {
@@ -236,15 +235,15 @@
           "context": "dsh-client-ui-agent-team"
         },
         "failure": {
-          "en": "Invalid persisted team record: {message}",
-          "zh": "团队持久记录无效：{message}",
+          "en": "Invalid persisted task record: {message}",
+          "zh": "任务记录无效：{message}",
           "origin": "app",
           "context": "dsh-client-ui-agent-team",
           "wordingChangedFrom": "Invalid persisted Team record: {message}"
         },
         "loading": {
-          "en": "Loading team…",
-          "zh": "正在加载团队…",
+          "en": "Loading task board…",
+          "zh": "正在加载任务板…",
           "origin": "app",
           "context": "dsh-client-ui-agent-team",
           "wordingChangedFrom": "Loading Team…"
@@ -252,25 +251,25 @@
         "memberStatus.failed": {
           "en": "Failed",
           "zh": "失败",
-          "origin": "app",
+          "origin": "repo",
           "context": "dsh-client-ui-agent-team"
         },
         "memberStatus.inactive": {
           "en": "Inactive",
           "zh": "未运行",
-          "origin": "app",
+          "origin": "repo",
           "context": "dsh-client-ui-agent-team"
         },
         "memberStatus.provisioning": {
           "en": "Provisioning",
           "zh": "准备中",
-          "origin": "app",
+          "origin": "repo",
           "context": "dsh-client-ui-agent-team"
         },
         "memberStatus.running": {
           "en": "Running",
           "zh": "运行中",
-          "origin": "app",
+          "origin": "repo",
           "context": "dsh-client-ui-agent-team"
         },
         "mode.description": {
@@ -300,18 +299,18 @@
         "model": {
           "en": "Model",
           "zh": "模型",
-          "origin": "app",
+          "origin": "repo",
           "context": "dsh-client-ui-agent-team"
         },
         "open": {
           "en": "Open member conversation",
           "zh": "打开成员会话",
-          "origin": "app",
+          "origin": "repo",
           "context": "dsh-client-ui-agent-team"
         },
         "owner": {
           "en": "Owner",
-          "zh": "Owner",
+          "zh": "负责人",
           "origin": "app",
           "context": "dsh-client-ui-agent-team"
         },
@@ -339,13 +338,13 @@
         "ready": {
           "en": "Ready",
           "zh": "可开始",
-          "origin": "app",
+          "origin": "repo",
           "context": "dsh-client-ui-agent-team"
         },
         "roster": {
           "en": "Members",
           "zh": "成员",
-          "origin": "app",
+          "origin": "repo",
           "context": "dsh-client-ui-agent-team"
         },
         "status.completed": {
@@ -369,13 +368,13 @@
         "task.collapse": {
           "en": "Show less",
           "zh": "收起",
-          "origin": "app",
+          "origin": "repo",
           "context": "dsh-client-ui-agent-team"
         },
         "task.expand": {
           "en": "Show more",
           "zh": "展开",
-          "origin": "app",
+          "origin": "repo",
           "context": "dsh-client-ui-agent-team"
         },
         "tasks": {
@@ -385,17 +384,18 @@
           "context": "dsh-client-ui-agent-team"
         },
         "trigger": {
-          "en": "Agent team",
-          "zh": "智能体团队",
+          "en": "Task board",
+          "zh": "任务板",
           "origin": "app",
           "context": "dsh-client-ui-agent-team",
           "wordingChangedFrom": "Agent Team"
         },
         "unavailable": {
-          "en": "Team is unavailable",
-          "zh": "Team 暂不可用",
+          "en": "Task board is unavailable",
+          "zh": "任务板暂不可用",
           "origin": "app",
-          "context": "dsh-client-ui-agent-team"
+          "context": "dsh-client-ui-agent-team",
+          "wordingChangedFrom": "Team is unavailable"
         },
         "unowned": {
           "en": "Unowned",
@@ -406,7 +406,7 @@
         "writeScopes": {
           "en": "Write scopes",
           "zh": "写入范围",
-          "origin": "app",
+          "origin": "repo",
           "context": "dsh-client-ui-agent-team"
         }
       }
@@ -1845,15 +1845,13 @@
           "en": "Record feedback about this session",
           "zh": "发送关于当前会话的反馈",
           "origin": "app",
-          "context": "dsh-client-ui-commands",
-          "wordingChangedFrom": "record feedback about this session"
+          "context": "dsh-client-ui-commands"
         },
         "description.goal": {
           "en": "Set or view the goal for a long-running task",
           "zh": "设置或查看长期任务目标",
           "origin": "app",
-          "context": "dsh-client-ui-commands",
-          "wordingChangedFrom": "set or view the goal for a long-running task"
+          "context": "dsh-client-ui-commands"
         },
         "description.permission": {
           "en": "Switch the permission preset (sandbox mode + approval policy)",
@@ -5169,15 +5167,13 @@
           "en": "DeepSeek Flash — account (paid)",
           "zh": "DeepSeek Flash · 账号（付费）",
           "origin": "app",
-          "context": "dsh-experimental-client-ui-cot-translation",
-          "wordingChangedFrom": "DeepSeek Flash — Account (paid)"
+          "context": "dsh-experimental-client-ui-cot-translation"
         },
         "deepseekOfficial": {
           "en": "DeepSeek Flash — official API (paid)",
           "zh": "DeepSeek Flash · 官方 API（付费）",
           "origin": "app",
-          "context": "dsh-experimental-client-ui-cot-translation",
-          "wordingChangedFrom": "DeepSeek Flash — Official API (paid)"
+          "context": "dsh-experimental-client-ui-cot-translation"
         },
         "failed": {
           "en": "Translation failed. Showing the original.",
@@ -5225,8 +5221,7 @@
           "en": "Each uncached fragment sends a separate paid DeepSeek Flash request through the selected account or official API credentials. Reopening reasoning reuses saved results; changing the provider, language, source text, or request settings may send a new paid request.",
           "zh": "每个未缓存片段都会通过所选账号或官方 API 凭据单独发送一次付费的 DeepSeek Flash 请求；重新展开会复用已保存的译文，更改服务、语言、原文或请求设置可能发送新的付费请求",
           "origin": "app",
-          "context": "dsh-experimental-client-ui-cot-translation",
-          "wordingChangedFrom": "Each uncached fragment sends a separate paid DeepSeek Flash request through the selected account or Official API credentials. Reopening reasoning reuses saved results; changing the provider, language, source text, or request settings may send a new paid request."
+          "context": "dsh-experimental-client-ui-cot-translation"
         },
         "privacy": {
           "en": "Expanded reasoning is sent to the selected service. It may contain private code or conversation details.",
@@ -5244,8 +5239,7 @@
           "en": "This provider is unavailable. Configure your DeepSeek account or official API provider, or choose an available service.",
           "zh": "此服务暂不可用，请配置 DeepSeek 账号或官方 API 服务，或选择可用的翻译服务",
           "origin": "app",
-          "context": "dsh-experimental-client-ui-cot-translation",
-          "wordingChangedFrom": "This provider is unavailable. Configure your DeepSeek account or Official API provider, or choose an available service."
+          "context": "dsh-experimental-client-ui-cot-translation"
         },
         "providerUnavailableOption": {
           "en": "{provider} — unavailable",
@@ -6069,19 +6063,17 @@
     },
     "deepseek-model-label-1017": {
       "sources": [
-        "dsh-client-ui-deepseek-model-label-1017",
         "packages/client/ui-deepseek-model-label-1017/src/client/locales.ts"
       ],
       "presentIn": [
-        "app",
         "repo"
       ],
       "keys": {
         "badge.label": {
           "en": "1017",
           "zh": "1017",
-          "origin": "app",
-          "context": "dsh-client-ui-deepseek-model-label-1017"
+          "origin": "repo",
+          "context": "packages/client/ui-deepseek-model-label-1017/src/client/locales.ts"
         }
       }
     },
@@ -13134,8 +13126,7 @@
           "en": "On-demand official plugins offer Update when their version differs from DSH. To update other plugins, uninstall and reinstall them.",
           "zh": "按需安装的官方插件会在版本与 DSH 不同时提供“更新”。其他插件请先卸载再安装新版。",
           "origin": "app",
-          "context": "dsh-client-ui-plugin-manager",
-          "wordingChangedFrom": "On-demand Official plugins offer Update when their version differs from DSH. To update other plugins, uninstall and reinstall them."
+          "context": "dsh-client-ui-plugin-manager"
         },
         "installUseGithubMirror": {
           "en": "Use mainland China mirror",
@@ -17374,8 +17365,7 @@
           "en": "[Getter / setter, not evaluated]",
           "zh": "[Getter / Setter，未执行]",
           "origin": "app",
-          "context": "dsh-experimental-session-inspector",
-          "wordingChangedFrom": "[Getter / Setter, not evaluated]"
+          "context": "dsh-experimental-session-inspector"
         },
         "object.empty": {
           "en": "Empty",
@@ -17393,8 +17383,7 @@
           "en": "Group data",
           "zh": "Group Data",
           "origin": "app",
-          "context": "dsh-experimental-session-inspector",
-          "wordingChangedFrom": "Group Data"
+          "context": "dsh-experimental-session-inspector"
         },
         "object.more": {
           "en": "Show more",
@@ -17418,8 +17407,7 @@
           "en": "Node data",
           "zh": "Node Data",
           "origin": "app",
-          "context": "dsh-experimental-session-inspector",
-          "wordingChangedFrom": "Node Data"
+          "context": "dsh-experimental-session-inspector"
         },
         "object.properties": {
           "en": "Other properties",
@@ -17437,8 +17425,7 @@
           "en": "Step data",
           "zh": "Step Data",
           "origin": "app",
-          "context": "dsh-experimental-session-inspector",
-          "wordingChangedFrom": "Step Data"
+          "context": "dsh-experimental-session-inspector"
         },
         "object.turn": {
           "en": "Turn",
@@ -17450,8 +17437,7 @@
           "en": "Turn data",
           "zh": "Turn Data",
           "origin": "app",
-          "context": "dsh-experimental-session-inspector",
-          "wordingChangedFrom": "Turn Data"
+          "context": "dsh-experimental-session-inspector"
         },
         "picker.cancel": {
           "en": "Cancel picking (Esc)",
@@ -17463,15 +17449,13 @@
           "en": "Hover in the main chat to preview, then click to select. Esc cancels.",
           "zh": "在左侧 Chat 中悬停预览，点击选取；Esc 取消。",
           "origin": "app",
-          "context": "dsh-experimental-session-inspector",
-          "wordingChangedFrom": "Hover in the main Chat to preview, then click to select. Esc cancels."
+          "context": "dsh-experimental-session-inspector"
         },
         "picker.noChat": {
           "en": "Open this session in the main chat before picking.",
           "zh": "请先在主区域打开当前 Session 的 Chat。",
           "origin": "app",
-          "context": "dsh-experimental-session-inspector",
-          "wordingChangedFrom": "Open this Session in the main Chat before picking."
+          "context": "dsh-experimental-session-inspector"
         },
         "picker.noMatch": {
           "en": "No matching record in this table. Pick another element or press Esc to cancel.",
@@ -17496,8 +17480,7 @@
           "en": "Session log",
           "zh": "会话数据诊断",
           "origin": "app",
-          "context": "dsh-experimental-session-inspector",
-          "wordingChangedFrom": "Session Log"
+          "context": "dsh-experimental-session-inspector"
         },
         "table.close": {
           "en": "Close",
@@ -17539,8 +17522,7 @@
           "en": "Follow latest",
           "zh": "跟踪最新",
           "origin": "app",
-          "context": "dsh-experimental-session-inspector",
-          "wordingChangedFrom": "Follow Latest"
+          "context": "dsh-experimental-session-inspector"
         },
         "table.loading": {
           "en": "Loading…",
@@ -17600,8 +17582,7 @@
           "en": "Chat group",
           "zh": "对话分组",
           "origin": "app",
-          "context": "dsh-experimental-session-inspector",
-          "wordingChangedFrom": "Chat Group"
+          "context": "dsh-experimental-session-inspector"
         },
         "view.presentation": {
           "en": "Presentation",
@@ -17613,8 +17594,7 @@
           "en": "Raw log",
           "zh": "原始数据",
           "origin": "app",
-          "context": "dsh-experimental-session-inspector",
-          "wordingChangedFrom": "Raw Log"
+          "context": "dsh-experimental-session-inspector"
         }
       }
     },

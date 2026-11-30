@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T07:02:34.244Z",
+  "generatedAt": "2026-11-30T07:05:26.167Z",
   "packageRoot": "~/Developer/dsh-locale-ru/.app-packages",
   "packages": [
     {
@@ -160,13 +160,6 @@
       "version": "0.2.2-rc.5",
       "namespaces": [
         "creationRecommendations"
-      ]
-    },
-    {
-      "package": "dsh-client-ui-deepseek-model-label-1017",
-      "version": "0.2.1-rc.5",
-      "namespaces": [
-        "deepseek-model-label-1017"
       ]
     },
     {
@@ -531,13 +524,6 @@
       ]
     },
     {
-      "package": "dsh-experimental-client-ui-agent-team",
-      "version": "0.2.2-rc.1",
-      "namespaces": [
-        "agent-team"
-      ]
-    },
-    {
       "package": "dsh-experimental-client-ui-cot-translation",
       "version": "0.2.2-rc.5",
       "namespaces": [
@@ -778,7 +764,7 @@
         "command.done": "Completed",
         "command.failed": "Failed",
         "command.failedReason": "Failed: {reason}",
-        "trigger": "Agent team",
+        "trigger": "Task board",
         "mode.label": "Enable agent teamwork",
         "mode.infoLabel": "About agent teamwork",
         "mode.description": "Coordinate work and progress across agents with a shared task board for better results on complex tasks, with correspondingly higher token costs.",
@@ -789,9 +775,9 @@
         "disable.cancel": "Cancel",
         "disable.confirm": "Disable",
         "disable.close": "Close",
-        "loading": "Loading team…",
-        "unavailable": "Team is unavailable",
-        "failure": "Invalid persisted team record: {message}",
+        "loading": "Loading task board…",
+        "unavailable": "Task board is unavailable",
+        "failure": "Invalid persisted task record: {message}",
         "empty": "No shared tasks yet. Create them through the conversation.",
         "tasks": "Shared tasks",
         "owner": "Owner",
@@ -799,20 +785,7 @@
         "blocked": "Blocked by dependencies",
         "status.pending": "Pending",
         "status.in_progress": "In progress",
-        "status.completed": "Completed",
-        "roster": "Members",
-        "model": "Model",
-        "open": "Open member conversation",
-        "current": "Current chat",
-        "blockedBy": "Blocked by",
-        "writeScopes": "Write scopes",
-        "ready": "Ready",
-        "task.expand": "Show more",
-        "task.collapse": "Show less",
-        "memberStatus.running": "Running",
-        "memberStatus.inactive": "Inactive",
-        "memberStatus.provisioning": "Provisioning",
-        "memberStatus.failed": "Failed"
+        "status.completed": "Completed"
       },
       "zh": {
         "progress.completed": "{count} 已完成",
@@ -823,7 +796,7 @@
         "command.done": "已完成",
         "command.failed": "执行失败",
         "command.failedReason": "执行失败：{reason}",
-        "trigger": "智能体团队",
+        "trigger": "任务板",
         "mode.label": "启用智能体团队协作",
         "mode.infoLabel": "关于智能体团队协作",
         "mode.description": "通过共享任务板协调多个智能体的分工与进度，复杂任务表现更佳，token 开销也相应更高。",
@@ -834,30 +807,17 @@
         "disable.cancel": "取消",
         "disable.confirm": "确认停用",
         "disable.close": "关闭",
-        "loading": "正在加载团队…",
-        "unavailable": "Team 暂不可用",
-        "failure": "团队持久记录无效：{message}",
+        "loading": "正在加载任务板…",
+        "unavailable": "任务板暂不可用",
+        "failure": "任务记录无效：{message}",
         "empty": "暂无共享任务，可以通过对话创建",
         "tasks": "共享任务",
-        "owner": "Owner",
+        "owner": "负责人",
         "unowned": "未分配",
         "blocked": "被依赖阻塞",
         "status.pending": "待处理",
         "status.in_progress": "进行中",
-        "status.completed": "已完成",
-        "roster": "成员",
-        "model": "模型",
-        "open": "打开成员会话",
-        "current": "当前会话",
-        "blockedBy": "依赖",
-        "writeScopes": "写入范围",
-        "ready": "可开始",
-        "task.expand": "展开",
-        "task.collapse": "收起",
-        "memberStatus.running": "运行中",
-        "memberStatus.inactive": "未运行",
-        "memberStatus.provisioning": "准备中",
-        "memberStatus.failed": "失败"
+        "status.completed": "已完成"
       },
       "ru": {
         "progress.completed": "{count} завершено",
@@ -878,10 +838,10 @@
         "disable.cancel": "Отмена",
         "disable.confirm": "Подтвердить отключение",
         "disable.close": "Закрыть",
-        "trigger": "Команда агентов",
-        "loading": "Загрузка команды…",
-        "unavailable": "Команда недоступна",
-        "failure": "Неверный сохраненный командный рекорд: {message}.",
+        "trigger": "Доска задач",
+        "loading": "Загрузка доски задач…",
+        "unavailable": "Доска задач недоступна",
+        "failure": "Недопустимая сохранённая запись задачи: {message}",
         "empty": "Общие задачи пока отсутствуют. Создайте их посредством разговора.",
         "tasks": "Общие задачи",
         "owner": "Владелец",
@@ -889,20 +849,7 @@
         "blocked": "Заблокировано зависимостями",
         "status.pending": "Ожидается",
         "status.in_progress": "В процессе",
-        "status.completed": "Завершено",
-        "roster": "Члены",
-        "model": "Модель",
-        "open": "Открыть беседу участников",
-        "current": "Текущий чат",
-        "blockedBy": "Заблокировано",
-        "writeScopes": "Запись областей",
-        "ready": "Готово",
-        "task.expand": "Показать больше",
-        "task.collapse": "Показать меньше",
-        "memberStatus.running": "Бег",
-        "memberStatus.inactive": "Неактивный",
-        "memberStatus.provisioning": "обеспечение",
-        "memberStatus.failed": "Не удалось"
+        "status.completed": "Завершено"
       },
       "other": {
         "ja": {
@@ -924,10 +871,10 @@
           "disable.cancel": "キャンセル",
           "disable.confirm": "無効にする",
           "disable.close": "閉じる",
-          "trigger": "エージェントチーム",
-          "loading": "チームを読み込み中…",
-          "unavailable": "チームは利用できません",
-          "failure": "保存されたチームレコードが無効です: {message}",
+          "trigger": "タスクボード",
+          "loading": "タスクボードを読み込み中…",
+          "unavailable": "タスクボードは利用できません",
+          "failure": "保存されたタスクレコードが無効です: {message}",
           "empty": "共有タスクはまだありません。会話から作成してください。",
           "tasks": "共有タスク",
           "owner": "オーナー",
@@ -935,20 +882,7 @@
           "blocked": "依存関係によりブロック中",
           "status.pending": "保留中",
           "status.in_progress": "進行中",
-          "status.completed": "完了",
-          "roster": "メンバー",
-          "model": "モデル",
-          "open": "メンバーの会話を開く",
-          "current": "現在のチャット",
-          "blockedBy": "ブロック元",
-          "writeScopes": "書き込みスコープ",
-          "ready": "準備完了",
-          "task.expand": "もっと見る",
-          "task.collapse": "折りたたむ",
-          "memberStatus.running": "実行中",
-          "memberStatus.inactive": "非アクティブ",
-          "memberStatus.provisioning": "プロビジョニング中",
-          "memberStatus.failed": "失敗"
+          "status.completed": "完了"
         },
         "es": {
           "progress.completed": "{count} completado",
@@ -969,10 +903,10 @@
           "disable.cancel": "Cancelar",
           "disable.confirm": "Confirmar desactivación",
           "disable.close": "Cerrar",
-          "trigger": "equipo de agentes",
-          "loading": "Cargando equipo…",
-          "unavailable": "El equipo no está disponible",
-          "failure": "Registro de equipo persistente no válido: {message}",
+          "trigger": "Tablero de tareas",
+          "loading": "Cargando tablero de tareas…",
+          "unavailable": "El tablero de tareas no está disponible",
+          "failure": "Registro de tarea persistente no válido: {message}",
           "empty": "Aún no hay tareas compartidas. Créelos a través de la conversación.",
           "tasks": "Tareas compartidas",
           "owner": "propietario",
@@ -980,20 +914,7 @@
           "blocked": "Bloqueado por dependencias",
           "status.pending": "Pendiente",
           "status.in_progress": "En progreso",
-          "status.completed": "Completado",
-          "roster": "Miembros",
-          "model": "modelo",
-          "open": "Abrir conversación de miembros",
-          "current": "charla actual",
-          "blockedBy": "Bloqueado por",
-          "writeScopes": "Escribir alcances",
-          "ready": "Listo",
-          "task.expand": "Mostrar más",
-          "task.collapse": "Mostrar menos",
-          "memberStatus.running": "corriendo",
-          "memberStatus.inactive": "Inactivo",
-          "memberStatus.provisioning": "Aprovisionamiento",
-          "memberStatus.failed": "Fallido"
+          "status.completed": "Completado"
         },
         "fr": {
           "progress.completed": "{count} terminé",
@@ -1014,10 +935,10 @@
           "disable.cancel": "Annuler",
           "disable.confirm": "Confirmer la désactivation",
           "disable.close": "Fermer",
-          "trigger": "Équipe d'agents",
-          "loading": "Chargement de l'équipe…",
-          "unavailable": "L'équipe n'est pas disponible",
-          "failure": "Enregistrement d'équipe persistant non valide : {message}",
+          "trigger": "Tableau des tâches",
+          "loading": "Chargement du tableau des tâches…",
+          "unavailable": "Le tableau des tâches n’est pas disponible",
+          "failure": "Enregistrement de tâche persistant non valide : {message}",
           "empty": "Aucune tâche partagée pour l'instant. Créez-les à travers la conversation.",
           "tasks": "Tâches partagées",
           "owner": "Propriétaire",
@@ -1025,20 +946,7 @@
           "blocked": "Bloqué par les dépendances",
           "status.pending": "En attente",
           "status.in_progress": "En cours",
-          "status.completed": "Terminé",
-          "roster": "Membres",
-          "model": "Modèle",
-          "open": "Conversation ouverte avec les membres",
-          "current": "Discussion actuelle",
-          "blockedBy": "Bloqué par",
-          "writeScopes": "Écrire des étendues",
-          "ready": "Prêt",
-          "task.expand": "Afficher plus",
-          "task.collapse": "Afficher moins",
-          "memberStatus.running": "Courir",
-          "memberStatus.inactive": "Inactif",
-          "memberStatus.provisioning": "Approvisionnement",
-          "memberStatus.failed": "Échec"
+          "status.completed": "Terminé"
         },
         "de": {
           "progress.completed": "{count} abgeschlossen",
@@ -1059,10 +967,10 @@
           "disable.cancel": "Abbrechen",
           "disable.confirm": "Deaktivierung bestätigen",
           "disable.close": "Schließen",
-          "trigger": "Agententeam",
-          "loading": "Team wird geladen…",
-          "unavailable": "Team ist nicht verfügbar",
-          "failure": "Ungültiger beibehaltener Teamdatensatz: {message}",
+          "trigger": "Aufgabenübersicht",
+          "loading": "Aufgabenübersicht wird geladen…",
+          "unavailable": "Aufgabenübersicht ist nicht verfügbar",
+          "failure": "Ungültiger gespeicherter Aufgabeneintrag: {message}",
           "empty": "Noch keine geteilten Aufgaben. Erstellen Sie sie durch das Gespräch.",
           "tasks": "Geteilte Aufgaben",
           "owner": "Besitzer",
@@ -1070,20 +978,7 @@
           "blocked": "Blockiert durch Abhängigkeiten",
           "status.pending": "Ausstehend",
           "status.in_progress": "In Bearbeitung",
-          "status.completed": "Abgeschlossen",
-          "roster": "Mitglieder",
-          "model": "Modell",
-          "open": "Öffnen Sie die Mitgliederkonversation",
-          "current": "Aktueller Chat",
-          "blockedBy": "Blockiert von",
-          "writeScopes": "Bereiche schreiben",
-          "ready": "Bereit",
-          "task.expand": "Mehr anzeigen",
-          "task.collapse": "Weniger anzeigen",
-          "memberStatus.running": "Laufen",
-          "memberStatus.inactive": "Inaktiv",
-          "memberStatus.provisioning": "Bereitstellung",
-          "memberStatus.failed": "Fehlgeschlagen"
+          "status.completed": "Abgeschlossen"
         },
         "pt": {
           "progress.completed": "{count} concluído",
@@ -1104,10 +999,10 @@
           "disable.cancel": "Cancelar",
           "disable.confirm": "Confirmar desativação",
           "disable.close": "Fechar",
-          "trigger": "Equipe de agentes",
-          "loading": "Carregando equipe…",
-          "unavailable": "A equipe não está disponível",
-          "failure": "Registro de equipe persistente inválido: {message}",
+          "trigger": "Quadro de tarefas",
+          "loading": "Carregando quadro de tarefas…",
+          "unavailable": "O quadro de tarefas não está disponível",
+          "failure": "Registro de tarefa persistente inválido: {message}",
           "empty": "Ainda não há tarefas compartilhadas. Crie-os através da conversa.",
           "tasks": "Tarefas compartilhadas",
           "owner": "Proprietário",
@@ -1115,25 +1010,11 @@
           "blocked": "Bloqueado por dependências",
           "status.pending": "Pendente",
           "status.in_progress": "Em andamento",
-          "status.completed": "Concluído",
-          "roster": "Membros",
-          "model": "Modelo",
-          "open": "Abrir conversa entre membros",
-          "current": "Bate-papo atual",
-          "blockedBy": "Bloqueado por",
-          "writeScopes": "Escrever escopos",
-          "ready": "Pronto",
-          "task.expand": "Mostrar mais",
-          "task.collapse": "Mostrar menos",
-          "memberStatus.running": "Correndo",
-          "memberStatus.inactive": "Inativo",
-          "memberStatus.provisioning": "Provisionamento",
-          "memberStatus.failed": "Falha"
+          "status.completed": "Concluído"
         }
       },
       "sources": [
-        "dsh-client-ui-agent-team",
-        "dsh-experimental-client-ui-agent-team"
+        "dsh-client-ui-agent-team"
       ]
     },
     "approval": {
@@ -8396,19 +8277,6 @@
       },
       "sources": [
         "dsh-cua"
-      ]
-    },
-    "deepseek-model-label-1017": {
-      "en": {
-        "badge.label": "1017"
-      },
-      "zh": {
-        "badge.label": "1017"
-      },
-      "ru": {},
-      "other": {},
-      "sources": [
-        "dsh-client-ui-deepseek-model-label-1017"
       ]
     },
     "deepseekChatImport": {

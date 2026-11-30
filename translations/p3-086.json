@@ -6,7 +6,7 @@
     "detail.schedule.custom": "Свой",
     "detail.schedule.ended": "Завершено",
     "detail.schedule.paused": "Приостановлено",
-    "tool.title.applyPatch": "Применить патч",
+    "tool.title.applyPatch": "Изменение",
     "tool.title.editSchedule": "Изменить задачу автоматизации",
     "tool.title.viewSchedule": "Просмотреть задачу автоматизации"
   }

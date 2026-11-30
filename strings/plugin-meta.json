@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T07:02:35.572Z",
+  "generatedAt": "2026-11-30T07:05:26.769Z",
   "packagesDir": "~/Developer/dsh-locale-ru/.app-packages",
   "repoRoot": "~/Developer/deepseek-harness",
   "stats": {
@@ -591,6 +591,12 @@
       ]
     },
     {
+      "en": "Enable team collaboration, team tools, the member roster, and the shared task board.",
+      "packages": [
+        "@deepseek-ai/dsh-experimental-agent-team-profile"
+      ]
+    },
+    {
       "en": "Endpoint-named mock for Typert Remote traffic: unary answers and stream scripts per <namespace>/<method>, live stream control, a log, and the Connection carrier face whole-client specs install",
       "packages": [
         "@deepseek-ai/dsh-remote-mock"
@@ -930,12 +936,6 @@
       "en": "Lets the agent view document pages as images, convert documents to other formats, and recalculate spreadsheets.",
       "packages": [
         "@deepseek-ai/dsh-tool-office"
-      ]
-    },
-    {
-      "en": "Lets the agent you talk to split a job among named teammates, track it on a shared task board, and report back with their results.",
-      "packages": [
-        "@deepseek-ai/dsh-experimental-agent-team-profile"
       ]
     },
     {
@@ -2514,13 +2514,6 @@
       "source": "app"
     },
     {
-      "name": "@deepseek-ai/dsh-api-account-controller",
-      "version": "0.2.2-rc.1",
-      "title": "api-account-controller",
-      "description": "Expose safe account operations over authenticated Remote",
-      "source": "app"
-    },
-    {
       "name": "@deepseek-ai/dsh-api-gateway",
       "version": "0.2.2-rc.5",
       "title": "api-gateway",
@@ -2798,13 +2791,6 @@
       "version": "0.2.2-rc.5",
       "title": "Personalized page cards",
       "description": "Show the proposal card after an answer with location choice, creation progress, undo and restore.",
-      "source": "app"
-    },
-    {
-      "name": "@deepseek-ai/dsh-client-ui-deepseek-model-label-1017",
-      "version": "0.2.1-rc.5",
-      "title": "@deepseek-ai/dsh-client-ui-deepseek-model-label-1017",
-      "description": "Temporary 1017 release badge for official DeepSeek Flash model labels",
       "source": "app"
     },
     {
@@ -3284,13 +3270,6 @@
       "source": "app"
     },
     {
-      "name": "@deepseek-ai/dsh-deepseek-account-platform",
-      "version": "0.2.2-rc.1",
-      "title": "deepseek-account-platform",
-      "description": "Authorize DeepSeek accounts through browser PKCE",
-      "source": "app"
-    },
-    {
       "name": "@deepseek-ai/dsh-deepseek-chat-import",
       "version": "0.2.2-rc.5",
       "title": "DeepSeek chat import",
@@ -3326,20 +3305,6 @@
       "source": "app"
     },
     {
-      "name": "@deepseek-ai/dsh-experimental-agent-team",
-      "version": "0.2.2-rc.1",
-      "title": "Team collaboration",
-      "description": "Manage team members, member messages, and shared tasks.",
-      "source": "app"
-    },
-    {
-      "name": "@deepseek-ai/dsh-experimental-agent-team-profile",
-      "version": "0.2.2-rc.1",
-      "title": "Agent teams",
-      "description": "Lets the agent you talk to split a job among named teammates, track it on a shared task board, and report back with their results.",
-      "source": "app"
-    },
-    {
       "name": "@deepseek-ai/dsh-experimental-api-speech-to-text",
       "version": "0.2.2-rc.5",
       "title": "Speech transcription API",
@@ -3358,13 +3323,6 @@
       "version": "0.2.2-rc.5",
       "title": "DSH badge skill",
       "description": "Let agents add a “powered by dsh” badge to documents, pull requests, and other outputs.",
-      "source": "app"
-    },
-    {
-      "name": "@deepseek-ai/dsh-experimental-client-ui-agent-team",
-      "version": "0.2.2-rc.1",
-      "title": "Team panel",
-      "description": "View team members and shared tasks, and navigate to member conversations.",
       "source": "app"
     },
     {
@@ -3519,13 +3477,6 @@
       "version": "0.2.2-rc.5",
       "title": "Persistent terminals",
       "description": "Gives the agent terminals that open as sidebar tabs you can watch and take over by typing in them. Processes keep running between tool calls, so it can start a dev server or REPL and come back later to read output; it can also read terminals you open yourself.",
-      "source": "app"
-    },
-    {
-      "name": "@deepseek-ai/dsh-experimental-tool-agent-team",
-      "version": "0.2.2-rc.1",
-      "title": "Team tools",
-      "description": "Give agents tools to coordinate members, exchange messages, and manage shared tasks.",
       "source": "app"
     },
     {
@@ -3834,13 +3785,6 @@
       "version": "0.2.2-rc.5",
       "title": "Office kit",
       "description": "Renders, converts, and recalculates Word, Excel, and PowerPoint documents for previews and the Office tools.",
-      "source": "app"
-    },
-    {
-      "name": "@deepseek-ai/dsh-office-to-pdf",
-      "version": "0.2.2-rc.1",
-      "title": "office-to-pdf",
-      "description": "Shared Office-to-PDF conversion with bounded queues and caching",
       "source": "app"
     },
     {
@@ -4817,6 +4761,13 @@
       "source": "repo"
     },
     {
+      "name": "@deepseek-ai/dsh-api-account-controller",
+      "version": "0.2.1-rc.2",
+      "title": "api-account-controller",
+      "description": "Expose safe account operations over authenticated Remote",
+      "source": "repo"
+    },
+    {
       "name": "@deepseek-ai/dsh-browser-use",
       "version": "0.2.1-rc.2",
       "title": "@deepseek-ai/dsh-browser-use",
@@ -4828,6 +4779,13 @@
       "version": "0.2.1-rc.2",
       "title": "@deepseek-ai/dsh-client-store",
       "description": "React-free observable and snapshot-store contracts with the shared Zustand/Immer engine",
+      "source": "repo"
+    },
+    {
+      "name": "@deepseek-ai/dsh-client-ui-deepseek-model-label-1017",
+      "version": "0.2.1-rc.2",
+      "title": "@deepseek-ai/dsh-client-ui-deepseek-model-label-1017",
+      "description": "Temporary 1017 release badge for official DeepSeek Flash model labels",
       "source": "repo"
     },
     {
@@ -4856,6 +4814,34 @@
       "version": "0.2.1-rc.2",
       "title": "@deepseek-ai/dsh-client-web",
       "description": "Web boot kernel: static module table, Cordis loader, framework-free boot page, and UI-renderer handoff",
+      "source": "repo"
+    },
+    {
+      "name": "@deepseek-ai/dsh-deepseek-account-platform",
+      "version": "0.2.1-rc.2",
+      "title": "deepseek-account-platform",
+      "description": "Authorize DeepSeek accounts through browser PKCE",
+      "source": "repo"
+    },
+    {
+      "name": "@deepseek-ai/dsh-office-to-pdf",
+      "version": "0.2.1-rc.2",
+      "title": "office-to-pdf",
+      "description": "Shared Office-to-PDF conversion with bounded queues and caching",
+      "source": "repo"
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-agent-team",
+      "version": "0.2.1-rc.2",
+      "title": "Team Collaboration",
+      "description": "Manage team members, member messages, and shared tasks.",
+      "source": "repo"
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-agent-team-profile",
+      "version": "0.2.1-rc.2",
+      "title": "Agent Teams",
+      "description": "Enable team collaboration, team tools, the member roster, and the shared task board.",
       "source": "repo"
     },
     {
@@ -4891,6 +4877,13 @@
       "version": "0.2.1-rc.2",
       "title": "@deepseek-ai/dsh-experimental-claude-code-mods",
       "description": "Experimental bridge: load Claude Code mods (hooks modules) and run their hook chains on DeepSeek Harness extension points",
+      "source": "repo"
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-client-ui-agent-team",
+      "version": "0.2.1-rc.2",
+      "title": "Team Panel",
+      "description": "View team members and shared tasks, and navigate to member conversations.",
       "source": "repo"
     },
     {
@@ -4940,6 +4933,13 @@
       "version": "0.2.1-rc.2",
       "title": "@deepseek-ai/dsh-experimental-ptc-runtime-python",
       "description": "CPython subprocess implementation of the DeepSeek Harness PTC execution seam",
+      "source": "repo"
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-tool-agent-team",
+      "version": "0.2.1-rc.2",
+      "title": "Team Tools",
+      "description": "Give agents tools to coordinate members, exchange messages, and manage shared tasks.",
       "source": "repo"
     },
     {
