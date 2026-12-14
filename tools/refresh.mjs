@@ -22,6 +22,7 @@ import { readFileSync, existsSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { homedir } from 'node:os'
+import { hasNativeRussian } from './lib/native-ru.mjs'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const root = resolve(here, '..')
@@ -141,9 +142,23 @@ const delta = missing + reworded + missingPluginText
 if (delta === 0 && failedSteps.length === 0) {
   console.log('дельты нет — перевод соответствует текущим сборкам')
   console.log('дальше: npm test (линтер, сборка, проверка бандла)')
+} else if (hasNativeRussian(packagesDir) && !check) {
+  console.log('дальше: переводить не нужно — сборка поставляет нативный русский;')
+  console.log('        словарь нужен только для старых сборок без него')
+} else if (!check && hasNativeRussian(packagesDir)) {
+  console.log('дальше: дельта информационная (нативный русский), переводить не нужно')
 } else {
   console.log('дальше: перевести файлы batches/p3-*.json и batches/plugin-*.json,')
   console.log('        затем node tools/mark-translated.mjs && npm test')
 }
 
-process.exitCode = failedSteps.length > 0 || (check && delta > 0) ? 1 : 0
+// Нативный русский делает дельту информационной: продукт сам переводит эти
+// строки, а наш словарь на таких сборках даже не регистрируется. Иначе каждая
+// альфа 0.3.x держала бы CI красным из-за строк, которые нам не нужны.
+const nativeRussian = hasNativeRussian(packagesDir)
+if (check && delta > 0 && nativeRussian) {
+  console.log('дельта информационная: сборка поставляет нативный русский,')
+  console.log('                     наш словарь на ней не используется — переводить не нужно')
+}
+const blockingDelta = check && delta > 0 && !nativeRussian
+process.exitCode = failedSteps.length > 0 || blockingDelta ? 1 : 0

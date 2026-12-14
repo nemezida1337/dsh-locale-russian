@@ -1,0 +1,177 @@
+{
+  "id": "p3-035",
+  "namespace": "sidebarSourcePreview",
+  "priority": "p3",
+  "count": 21,
+  "items": [
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "all",
+      "en": "Select all matches",
+      "zh": "选择全部匹配项",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "close",
+      "en": "Close search",
+      "zh": "关闭查找",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "copied",
+      "en": "Copied",
+      "zh": "已复制",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "copy",
+      "en": "Copy",
+      "zh": "复制",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "copyFailed",
+      "en": "Copy failed. Try again.",
+      "zh": "复制失败，请重试",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "currentMatch",
+      "en": "Current match",
+      "zh": "当前匹配项",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "editor",
+      "en": "Code",
+      "zh": "代码",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "find",
+      "en": "Find",
+      "zh": "查找",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "highlightFailed",
+      "en": "Syntax highlighting failed to load.",
+      "zh": "语法高亮加载失败",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "loading",
+      "en": "Rendering document...",
+      "zh": "文档渲染中...",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "matchCase",
+      "en": "Match case",
+      "zh": "区分大小写",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "next",
+      "en": "Next",
+      "zh": "下一处",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "onLine",
+      "en": "On line",
+      "zh": "行号",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "partial",
+      "en": "Search includes loaded content only",
+      "zh": "搜索仅包含已加载内容",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "previous",
+      "en": "Previous",
+      "zh": "上一处",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "regexp",
+      "en": "Regular expression",
+      "zh": "正则表达式",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "search",
+      "en": "Find in file",
+      "zh": "在文件中查找",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "selectionLimited",
+      "en": "Selected the first {count} matches only.",
+      "zh": "仅选中了前 {count} 个匹配项。",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "settings.error",
+      "en": "Couldn't save this setting. Try again.",
+      "zh": "无法保存此设置，请重试。",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "settings.title",
+      "en": "Enable new file preview",
+      "zh": "启用新版文件预览",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarSourcePreview",
+      "key": "wholeWord",
+      "en": "Whole word",
+      "zh": "整词匹配",
+      "context": "dsh-client-ui-sidebar-documentpreview",
+      "priority": "p3"
+    }
+  ]
+}

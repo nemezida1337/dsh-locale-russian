@@ -1,0 +1,16 @@
+{
+  "id": "p3-038",
+  "namespace": "stats",
+  "priority": "p3",
+  "count": 1,
+  "items": [
+    {
+      "namespace": "stats",
+      "key": "options.toggle",
+      "en": "Display options",
+      "zh": "显示选项",
+      "context": "dsh-experimental-client-ui-stats",
+      "priority": "p3"
+    }
+  ]
+}

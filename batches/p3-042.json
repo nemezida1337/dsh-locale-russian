@@ -1,0 +1,112 @@
+{
+  "id": "p3-042",
+  "namespace": "trajectory",
+  "priority": "p3",
+  "count": 13,
+  "items": [
+    {
+      "namespace": "trajectory",
+      "key": "record.effectivePromptNote",
+      "en": "Instructions in effect at this point, combined into one prompt. The model receives them as an initial system message followed by incremental updates.",
+      "zh": "此处生效的指令，合并为一份提示词显示。模型实际收到的是初始系统消息及其后的增量更新。",
+      "context": "dsh-client-ui-trajectory",
+      "priority": "p3"
+    },
+    {
+      "namespace": "trajectory",
+      "key": "record.systemSection.added",
+      "en": "Added",
+      "zh": "新增",
+      "context": "dsh-client-ui-trajectory",
+      "priority": "p3"
+    },
+    {
+      "namespace": "trajectory",
+      "key": "record.systemSection.cleared",
+      "en": "Cleared",
+      "zh": "清空",
+      "context": "dsh-client-ui-trajectory",
+      "priority": "p3"
+    },
+    {
+      "namespace": "trajectory",
+      "key": "record.systemSection.removed",
+      "en": "Removed",
+      "zh": "移除",
+      "context": "dsh-client-ui-trajectory",
+      "priority": "p3"
+    },
+    {
+      "namespace": "trajectory",
+      "key": "record.systemSection.reordered",
+      "en": "Reordered",
+      "zh": "调整顺序",
+      "context": "dsh-client-ui-trajectory",
+      "priority": "p3"
+    },
+    {
+      "namespace": "trajectory",
+      "key": "record.systemSection.unchanged",
+      "en": "Unchanged",
+      "zh": "未变化",
+      "context": "dsh-client-ui-trajectory",
+      "priority": "p3"
+    },
+    {
+      "namespace": "trajectory",
+      "key": "record.systemSection.updated",
+      "en": "Updated",
+      "zh": "更新",
+      "context": "dsh-client-ui-trajectory",
+      "priority": "p3"
+    },
+    {
+      "namespace": "trajectory",
+      "key": "record.systemUpdateReset",
+      "en": "Replaces all earlier instructions",
+      "zh": "取代此前的全部指令",
+      "context": "dsh-client-ui-trajectory",
+      "priority": "p3"
+    },
+    {
+      "namespace": "trajectory",
+      "key": "record.systemUpdates",
+      "en": "System message updates",
+      "zh": "系统消息更新",
+      "context": "dsh-client-ui-trajectory",
+      "priority": "p3"
+    },
+    {
+      "namespace": "trajectory",
+      "key": "record.toolOrderChanged",
+      "en": "Only the order of the tools changed.",
+      "zh": "只有工具的顺序发生了变化。",
+      "context": "dsh-client-ui-trajectory",
+      "priority": "p3"
+    },
+    {
+      "namespace": "trajectory",
+      "key": "record.toolsAdded",
+      "en": "Added tools",
+      "zh": "新增工具",
+      "context": "dsh-client-ui-trajectory",
+      "priority": "p3"
+    },
+    {
+      "namespace": "trajectory",
+      "key": "record.toolsRemoved",
+      "en": "Removed tools",
+      "zh": "移除工具",
+      "context": "dsh-client-ui-trajectory",
+      "priority": "p3"
+    },
+    {
+      "namespace": "trajectory",
+      "key": "tab.update",
+      "en": "Update",
+      "zh": "更新",
+      "context": "dsh-client-ui-trajectory",
+      "priority": "p3"
+    }
+  ]
+}

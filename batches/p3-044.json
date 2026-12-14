@@ -1,0 +1,170 @@
+{
+  "id": "p3-044",
+  "namespace": "workspace",
+  "priority": "p3",
+  "count": 19,
+  "items": [
+    {
+      "namespace": "workspace",
+      "key": "menu.archiveAllSessions",
+      "en": "Archive all sessions",
+      "zh": "归档所有会话",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3"
+    },
+    {
+      "namespace": "workspace",
+      "key": "menu.markRead",
+      "en": "Mark as read",
+      "zh": "标为已读",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3"
+    },
+    {
+      "namespace": "workspace",
+      "key": "menu.markUnread",
+      "en": "Mark as unread",
+      "zh": "标为未读",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3"
+    },
+    {
+      "namespace": "workspace",
+      "key": "picker.noResults",
+      "en": "No matching workspaces",
+      "zh": "未找到匹配的工作区",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3"
+    },
+    {
+      "namespace": "workspace",
+      "key": "picker.search",
+      "en": "Search workspaces",
+      "zh": "搜索工作区",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3"
+    },
+    {
+      "namespace": "workspace",
+      "key": "shortcut.archivedReading",
+      "en": "Archived sessions have no unread reminders",
+      "zh": "已归档的会话没有未读提醒",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3"
+    },
+    {
+      "namespace": "workspace",
+      "key": "shortcut.closeDialog",
+      "en": "Close the open dialog first",
+      "zh": "请先关闭打开的对话框",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3"
+    },
+    {
+      "namespace": "workspace",
+      "key": "shortcut.closePanel",
+      "en": "Close the open panel to return to the session",
+      "zh": "请先关闭打开的面板，返回会话",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3"
+    },
+    {
+      "namespace": "workspace",
+      "key": "shortcut.readingUnavailable",
+      "en": "Reading state is unavailable. Reload the page to reconnect.",
+      "zh": "当前无法修改阅读状态，请刷新页面以重新连接",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3"
+    },
+    {
+      "namespace": "workspace",
+      "key": "shortcut.toggleRead",
+      "en": "Toggle read/unread",
+      "zh": "切换已读/未读",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3"
+    },
+    {
+      "namespace": "workspace",
+      "key": "status.failed",
+      "en": "Run failed",
+      "zh": "运行出错",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3"
+    },
+    {
+      "namespace": "workspace",
+      "key": "status.unread",
+      "en": "Unread",
+      "zh": "未读",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3"
+    },
+    {
+      "namespace": "workspace",
+      "key": "toast.readingFailed",
+      "en": "Could not confirm reading state. Try again.",
+      "zh": "未能确认阅读状态，请重试",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3"
+    },
+    {
+      "namespace": "workspace",
+      "key": "toast.workspaceSessionsActive.one",
+      "en": "{n} session is still running. Stop it and try again.",
+      "zh": "有 {n} 个会话正在执行任务，请先停止后重试",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3",
+      "plural": true,
+      "pair": "toast.workspaceSessionsActive"
+    },
+    {
+      "namespace": "workspace",
+      "key": "toast.workspaceSessionsActive.other",
+      "en": "{n} sessions are still running. Stop them and try again.",
+      "zh": "有 {n} 个会话正在执行任务，请先停止后重试",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3",
+      "plural": true,
+      "pair": "toast.workspaceSessionsActive",
+      "siblingIsOne": true
+    },
+    {
+      "namespace": "workspace",
+      "key": "toast.workspaceSessionsArchiveFailed",
+      "en": "Archive failed. Try again later.",
+      "zh": "归档失败，请稍后重试",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3"
+    },
+    {
+      "namespace": "workspace",
+      "key": "toast.workspaceSessionsArchived.one",
+      "en": "Archived {n} session",
+      "zh": "已归档 {n} 个会话",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3",
+      "plural": true,
+      "pair": "toast.workspaceSessionsArchived"
+    },
+    {
+      "namespace": "workspace",
+      "key": "toast.workspaceSessionsArchived.other",
+      "en": "Archived {n} sessions",
+      "zh": "已归档 {n} 个会话",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3",
+      "plural": true,
+      "pair": "toast.workspaceSessionsArchived",
+      "siblingIsOne": true
+    },
+    {
+      "namespace": "workspace",
+      "key": "toast.workspaceSessionsArchivedFilter",
+      "en": ". You can ",
+      "zh": "，可",
+      "context": "dsh-client-ui-workspace",
+      "priority": "p3"
+    }
+  ]
+}

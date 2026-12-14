@@ -164,7 +164,7 @@ Object.defineProperty(globalThis, 'navigator', {
 let dictionaryWords = ['GitHub', 'Lifeshare', 'GigaAM']
 let autoLearnSetting = true
 let profilesUnavailable = false
-let updatePayload = { ok: true, installed: '0.26.0', latest: '0.26.0', upToDate: true }
+let updatePayload = { ok: true, installed: '0.27.0', latest: '0.27.0', upToDate: true }
 let profilesState = {
   active: 'default',
   autoSwitch: true,
@@ -1209,8 +1209,8 @@ console.log('уведомление об обновлении')
   storage.clear()
   updatePayload = {
     ok: true,
-    installed: '0.26.0',
-    latest: '0.27.0',
+    installed: '0.27.0',
+    latest: '0.28.0',
     critical: true,
     requiresRestart: true,
     changelogUrl: 'https://example.com/changelog',
@@ -1222,7 +1222,7 @@ console.log('уведомление об обновлении')
   const chip = documentStub.body.children.find((child) => child.getAttribute?.('data-dsh-locale-ru-update') !== null)
   check('чип обновления появился', chip !== undefined)
   const chipText = (chip?.children ?? []).map((child) => String(child.textContent ?? '')).join(' ')
-  check('чип показывает версию и критичность', chipText.includes('0.27.0') && chipText.includes('Критично'), chipText)
+  check('чип показывает версию и критичность', chipText.includes('0.28.0') && chipText.includes('Критично'), chipText)
   chip.dispatch('click')
   await new Promise((resolvePromise) => setTimeout(resolvePromise, 40))
   const panel = documentStub.body.children.find((child) => child.getAttribute?.('data-dsh-locale-ru-update-panel') !== null)
@@ -1250,7 +1250,7 @@ console.log('уведомление об обновлении')
   check('без нативного remote копируется команда', clipboardWrites.some((text) => text.includes('dsh-locale-russian-install')), JSON.stringify(clipboardWrites))
   // Позже: чип скрывается на 24 часа.
   updatePayload = {
-    ok: true, installed: '0.26.0', latest: '0.27.0',
+    ok: true, installed: '0.27.0', latest: '0.28.0',
     notes: { new: ['Новая фича'] },
   }
   await debugApi.checkUpdate(true)
@@ -1262,10 +1262,10 @@ console.log('уведомление об обновлении')
   findNested(panelAgain, 'Позже').dispatch('click')
   await new Promise((resolvePromise) => setTimeout(resolvePromise, 60))
   check('Позже скрывает уведомление', !documentStub.body.children.some((child) => child.getAttribute?.('data-dsh-locale-ru-update') !== null))
-  check('Позже сохраняет snooze', JSON.parse(storage.get('dsh-locale-ru-update-snooze') ?? '{}').version === '0.27.0', storage.get('dsh-locale-ru-update-snooze'))
+  check('Позже сохраняет snooze', JSON.parse(storage.get('dsh-locale-ru-update-snooze') ?? '{}').version === '0.28.0', storage.get('dsh-locale-ru-update-snooze'))
   // Пропустить версию: больше не предлагать её.
   storage.clear()
-  updatePayload = { ok: true, installed: '0.26.0', latest: '0.28.0', notes: {} }
+  updatePayload = { ok: true, installed: '0.27.0', latest: '0.29.0', notes: {} }
   await debugApi.checkUpdate(true)
   await new Promise((resolvePromise) => setTimeout(resolvePromise, 60))
   const chipSkip = documentStub.body.children.find((child) => child.getAttribute?.('data-dsh-locale-ru-update') !== null)
@@ -1274,9 +1274,9 @@ console.log('уведомление об обновлении')
   const panelSkip = documentStub.body.children.find((child) => child.getAttribute?.('data-dsh-locale-ru-update-panel') !== null)
   findNested(panelSkip, 'Пропустить версию').dispatch('click')
   await new Promise((resolvePromise) => setTimeout(resolvePromise, 60))
-  check('Пропустить сохраняет версию', String(storage.get('dsh-locale-ru-update-skip') ?? '').includes('0.28.0'), storage.get('dsh-locale-ru-update-skip'))
+  check('Пропустить сохраняет версию', String(storage.get('dsh-locale-ru-update-skip') ?? '').includes('0.29.0'), storage.get('dsh-locale-ru-update-skip'))
   check('после пропуска чипа нет', !documentStub.body.children.some((child) => child.getAttribute?.('data-dsh-locale-ru-update') !== null))
-  updatePayload = { ok: true, installed: '0.26.0', latest: '0.26.0', upToDate: true }
+  updatePayload = { ok: true, installed: '0.27.0', latest: '0.27.0', upToDate: true }
   await debugApi.checkUpdate(true)
   storage.clear()
 }

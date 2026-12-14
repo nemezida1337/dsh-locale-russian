@@ -1,0 +1,232 @@
+{
+  "id": "p3-029",
+  "namespace": "sessionAutoResume",
+  "priority": "p3",
+  "count": 26,
+  "items": [
+    {
+      "namespace": "sessionAutoResume",
+      "key": "ask.bulkHint",
+      "en": "With this many sessions, you can only continue all or none.",
+      "zh": "会话较多，只能全部继续或全部不继续",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "ask.dismiss",
+      "en": "Don't continue",
+      "zh": "全部不继续",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "ask.heading.one",
+      "en": "{count} session was interrupted by a restart",
+      "zh": "{count} 个会话因重启中断",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3",
+      "plural": true,
+      "pair": "ask.heading"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "ask.heading.other",
+      "en": "{count} sessions were interrupted by a restart",
+      "zh": "{count} 个会话因重启中断",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3",
+      "plural": true,
+      "pair": "ask.heading",
+      "siblingIsOne": true
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "ask.hint.settled",
+      "en": "The model in each continued session is told about the restart.",
+      "zh": "继续时会告知模型发生过重启",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "ask.hint.unsettled",
+      "en": "The app quit soon after it last started, so sessions were not continued automatically. Choose which to continue.",
+      "zh": "上次启动后很快就退出了，因此没有自动继续会话。请选择要继续的会话",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "ask.resume",
+      "en": "Continue selected ({count})",
+      "zh": "继续所选（{count}）",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "ask.resumeAll",
+      "en": "Continue all",
+      "zh": "全部继续",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "ask.selectAll",
+      "en": "Select all",
+      "zh": "全选",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "earlier.title",
+      "en": "Restart at {time}",
+      "zh": "{time} 重启后的恢复",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "failure.SESSION_AUTO_RESUME_UNFLUSHED",
+      "en": "The continuation message may not have been saved.",
+      "zh": "继续消息可能未保存",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "failure.other",
+      "en": "Could not continue: {message}",
+      "zh": "无法继续：{message}",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3",
+      "plural": true,
+      "pair": "failure",
+      "siblingIsOne": true
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "failure.session/agent-busy",
+      "en": "The session is busy. Try continuing it later.",
+      "zh": "会话正忙，请稍后再继续",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "failure.session/writer-held",
+      "en": "Another instance of the app is using this session.",
+      "zh": "另一个应用实例正在使用此会话",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "panel.label",
+      "en": "Session recovery",
+      "zh": "会话恢复",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "progress.close",
+      "en": "Close",
+      "zh": "关闭",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "progress.done.one",
+      "en": "Continued {count} session",
+      "zh": "已继续 {count} 个会话",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3",
+      "plural": true,
+      "pair": "progress.done"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "progress.done.other",
+      "en": "Continued {count} sessions",
+      "zh": "已继续 {count} 个会话",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3",
+      "plural": true,
+      "pair": "progress.done",
+      "siblingIsOne": true
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "progress.partial",
+      "en": "{resumed} of {total} sessions continued, {failed} failed",
+      "zh": "已继续 {resumed}/{total} 个会话，{failed} 个失败",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "progress.running",
+      "en": "Continuing sessions {done}/{total}",
+      "zh": "正在继续会话 {done}/{total}",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "session.open",
+      "en": "Open session: {title}",
+      "zh": "打开会话：{title}",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "session.untitled",
+      "en": "Untitled session",
+      "zh": "未命名会话",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "status.failed",
+      "en": "Failed",
+      "zh": "继续失败",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "status.queued",
+      "en": "Waiting",
+      "zh": "等待中",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "status.resumed",
+      "en": "Continued",
+      "zh": "已继续",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionAutoResume",
+      "key": "status.resuming",
+      "en": "Continuing",
+      "zh": "正在继续",
+      "context": "dsh-session-auto-resume",
+      "priority": "p3"
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "id": "plugin-07",
+  "kind": "plugin-meta",
+  "count": 36,
+  "items": [
+    {
+      "kind": "title",
+      "en": "SDK profile",
+      "packages": [
+        "@deepseek-ai/dsh-sdk-app"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "SDK server",
+      "packages": [
+        "@deepseek-ai/dsh-sdk-jsonrpc-server"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Session auto-resume",
+      "packages": [
+        "@deepseek-ai/dsh-session-auto-resume"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "All-message session titles",
+      "packages": [
+        "@deepseek-ai/dsh-session-title-all-prompts-llm"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Shared textures",
+      "packages": [
+        "@deepseek-ai/dsh-shared-texture"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Office skills",
+      "packages": [
+        "@deepseek-ai/dsh-skill-office"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "DeepSeek cloud recognition",
+      "packages": [
+        "@deepseek-ai/dsh-speech-to-text-deepseek"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Sidebar terminal backend",
+      "packages": [
+        "@deepseek-ai/dsh-terminal-panel"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Speech synthesis",
+      "packages": [
+        "@deepseek-ai/dsh-text-to-speech"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "DeepSeek cloud synthesis",
+      "packages": [
+        "@deepseek-ai/dsh-text-to-speech-deepseek"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Time awareness",
+      "packages": [
+        "@deepseek-ai/dsh-time-context"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "tmux context",
+      "packages": [
+        "@deepseek-ai/dsh-tmux-context"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Team tools",
+      "packages": [
+        "@deepseek-ai/dsh-tool-agent-team"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Office tools",
+      "packages": [
+        "@deepseek-ai/dsh-tool-document"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Tool execution hosts",
+      "packages": [
+        "@deepseek-ai/dsh-tool-exec-host"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Native tool execution",
+      "packages": [
+        "@deepseek-ai/dsh-tool-registry-native"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "PTC tool execution",
+      "packages": [
+        "@deepseek-ai/dsh-tool-registry-ptc"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Scheduling tools",
+      "packages": [
+        "@deepseek-ai/dsh-tool-schedule"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Session control tools",
+      "packages": [
+        "@deepseek-ai/dsh-tool-session-control"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Session history tools",
+      "packages": [
+        "@deepseek-ai/dsh-tool-session-query"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Text editor tools",
+      "packages": [
+        "@deepseek-ai/dsh-tool-str-replace-editor"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Persistent terminal tools",
+      "packages": [
+        "@deepseek-ai/dsh-tool-terminal"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Workspace dependencies",
+      "packages": [
+        "@deepseek-ai/dsh-tool-workspace-dependencies"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "CLI app upstream skills",
+      "packages": [
+        "@deepseek-ai/dsh-upstream-skills"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Session working directories",
+      "packages": [
+        "@deepseek-ai/dsh-working-directory"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Working directory context",
+      "packages": [
+        "@deepseek-ai/dsh-working-directory-context"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Team Collaboration",
+      "packages": [
+        "@deepseek-ai/dsh-experimental-agent-team"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Agent Teams",
+      "packages": [
+        "@deepseek-ai/dsh-experimental-agent-team-profile"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Browser Use (Chrome DevTools)",
+      "packages": [
+        "@deepseek-ai/dsh-experimental-browser-use-chrome-devtools-mcp"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Browser Use (Playwright)",
+      "packages": [
+        "@deepseek-ai/dsh-experimental-browser-use-playwright-mcp"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Team Panel",
+      "packages": [
+        "@deepseek-ai/dsh-experimental-client-ui-agent-team"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Computer Use (Cua Driver MCP)",
+      "packages": [
+        "@deepseek-ai/dsh-experimental-computer-use-cua-driver-mcp"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Computer Use (Cua Driver)",
+      "packages": [
+        "@deepseek-ai/dsh-experimental-computer-use-cua-driver-native"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Team Tools",
+      "packages": [
+        "@deepseek-ai/dsh-experimental-tool-agent-team"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Claude Code subagent",
+      "packages": [
+        "@deepseek-ai/dsh-subagent-claude-code"
+      ]
+    },
+    {
+      "kind": "title",
+      "en": "Codex subagent",
+      "packages": [
+        "@deepseek-ai/dsh-subagent-codex"
+      ]
+    }
+  ]
+}

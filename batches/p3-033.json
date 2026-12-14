@@ -1,0 +1,56 @@
+{
+  "id": "p3-033",
+  "namespace": "settings.models",
+  "priority": "p3",
+  "count": 6,
+  "items": [
+    {
+      "namespace": "settings.models",
+      "key": "keyClear",
+      "en": "Clear API key",
+      "zh": "清除 API 密钥",
+      "context": "dsh-client-ui-settings-models",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings.models",
+      "key": "keyReplace",
+      "en": "Replace API key",
+      "zh": "更换 API 密钥",
+      "context": "dsh-client-ui-settings-models",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings.models",
+      "key": "keyReplacementPlaceholder",
+      "en": "Enter a new API key",
+      "zh": "输入新的 API 密钥",
+      "context": "dsh-client-ui-settings-models",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings.models",
+      "key": "modelsGuide",
+      "en": "Model configuration guide",
+      "zh": "模型配置指南",
+      "context": "dsh-client-ui-settings-models",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings.models",
+      "key": "modelsGuideUrl",
+      "en": "https://deepseek-harness.github.io/deepseek-harness/en/guide/providers",
+      "zh": "https://deepseek-harness.github.io/deepseek-harness/guide/providers",
+      "context": "dsh-client-ui-settings-models",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings.models",
+      "key": "retryCodeInvalidToolArguments",
+      "en": "Invalid tool arguments",
+      "zh": "工具参数无效",
+      "context": "dsh-client-ui-settings-models",
+      "priority": "p3"
+    }
+  ]
+}

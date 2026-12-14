@@ -1,0 +1,32 @@
+{
+  "id": "p3-034",
+  "namespace": "settings.subagent",
+  "priority": "p3",
+  "count": 3,
+  "items": [
+    {
+      "namespace": "settings.subagent",
+      "key": "subagentDefaultModel",
+      "en": "Default Subagent model",
+      "zh": "子智能体默认模型",
+      "context": "dsh-client-ui-settings-subagent",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings.subagent",
+      "key": "subagentDefaultModelHint",
+      "en": "Used when an agent starts a Subagent without choosing a model. A delegation tool with its own configured model keeps that model.",
+      "zh": "父智能体未指定模型时使用此项。",
+      "context": "dsh-client-ui-settings-subagent",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings.subagent",
+      "key": "subagentDefaultModelInherit",
+      "en": "Same as parent agent",
+      "zh": "与父 Agent 相同",
+      "context": "dsh-client-ui-settings-subagent",
+      "priority": "p3"
+    }
+  ]
+}

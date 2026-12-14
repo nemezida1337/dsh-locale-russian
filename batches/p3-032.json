@@ -1,0 +1,80 @@
+{
+  "id": "p3-032",
+  "namespace": "settings.agentPreset",
+  "priority": "p3",
+  "count": 9,
+  "items": [
+    {
+      "namespace": "settings.agentPreset",
+      "key": "composerNoticeBody",
+      "en": "The mode sets the agent’s tools and how it works. Use Standard mode to carry out tasks, or Chat mode for conversation and everyday search.",
+      "zh": "会话模式会影响工具调用、工作方式等，执行任务可选用「标准模式」，聊天和日常搜索可用「聊天模式」。",
+      "context": "dsh-client-ui-agent-preset",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings.agentPreset",
+      "key": "composerNoticeTitle",
+      "en": "You can switch modes before starting the conversation",
+      "zh": "开始对话前可以切换模式",
+      "context": "dsh-client-ui-agent-preset",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings.agentPreset",
+      "key": "composerSeatHint",
+      "en": "Choose the agent preset this task continues with",
+      "zh": "选择继续本任务使用的 Agent 预设",
+      "context": "dsh-client-ui-agent-preset",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings.agentPreset",
+      "key": "composerSeatLabel",
+      "en": "Agent preset: {name}",
+      "zh": "Agent 预设：{name}",
+      "context": "dsh-client-ui-agent-preset",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings.agentPreset",
+      "key": "guideChatExplanation",
+      "en": "### What is included\n\nA one-sentence system prompt, web search, and link reading. With each message the model is told the date, weekday, and language. Older history is compacted automatically under context pressure; use /compact while the agent is idle to compact it manually. The built-in preset does not load Skills, planning, file tools, or a terminal.\n\n### When to choose it\n\nUse it for conversation and for answers that need current information from the web. It cannot read or change files in the workspace or run commands; choose Standard mode for that work.",
+      "zh": "### 包含哪些能力\n\n系统提示词只有一句，工具只有联网搜索和阅读链接。每次发消息时会把日期、星期和语言告诉模型。上下文压力达到阈值时自动压缩较早历史；Agent 空闲时可输入 /compact 手动压缩。内置预设不加载 Skills、计划、文件工具和终端。\n\n### 什么时候选\n\n适合对话，以及需要从网上获取最新信息的问题。它不能读取或修改工作区里的文件，也不能运行命令；这类工作请用标准模式。",
+      "context": "dsh-client-ui-agent-preset",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings.agentPreset",
+      "key": "guideChatIntro",
+      "en": "Choose Chat mode when starting a new task that is a conversation: ask a question, talk through an idea, or have it look something up on the web.",
+      "zh": "新建任务时选择「聊天模式」，直接提问、讨论想法，或让它上网查资料。",
+      "context": "dsh-client-ui-agent-preset",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings.agentPreset",
+      "key": "guideChatUsage",
+      "en": "### Ask about something current\n\n> What changed in the latest stable Node.js release? List the main changes and link to the sources.\n\nExpected output: a short answer with links to the pages it used.\n\n### Talk through an idea\n\n> I am preparing a ten-minute talk on prompt caching for an engineering team. Suggest an outline and one example worth showing.\n\nExpected output: an outline in the conversation. No files are created.",
+      "zh": "### 询问最近的事\n\n> Node.js 最新的稳定版有哪些主要变化？列出要点并附上来源链接。\n\n预期产出：一段简短的回答，附带所用网页的链接。\n\n### 讨论一个想法\n\n> 我要给工程团队做十分钟的分享，主题是提示词缓存。帮我列一个提纲，并建议一个值得展示的例子。\n\n预期产出：对话中的一份提纲，不会创建文件。",
+      "context": "dsh-client-ui-agent-preset",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings.agentPreset",
+      "key": "presetChatDescription",
+      "en": "A conversation close to DeepSeek Chat on the web. It searches the web and reads links as needed, and does not read or change files or run commands.",
+      "zh": "接近 DeepSeek 网页端的对话体验：按需联网搜索、阅读链接后作答。不读写文件，也不运行命令。",
+      "context": "dsh-client-ui-agent-preset",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings.agentPreset",
+      "key": "presetChatName",
+      "en": "Chat mode",
+      "zh": "聊天模式",
+      "context": "dsh-client-ui-agent-preset",
+      "priority": "p3"
+    }
+  ]
+}

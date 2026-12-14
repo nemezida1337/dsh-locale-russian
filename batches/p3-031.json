@@ -1,0 +1,96 @@
+{
+  "id": "p3-031",
+  "namespace": "settings",
+  "priority": "p3",
+  "count": 11,
+  "items": [
+    {
+      "namespace": "settings",
+      "key": "desktop.channel.develop",
+      "en": "Development",
+      "zh": "开发版",
+      "context": "dsh-client-ui-settings-general",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings",
+      "key": "desktop.channel.unlock.cancel",
+      "en": "Cancel",
+      "zh": "取消",
+      "context": "dsh-client-ui-settings-general",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings",
+      "key": "desktop.channel.unlock.confirm",
+      "en": "Switch to nightly",
+      "zh": "切换到每日构建",
+      "context": "dsh-client-ui-settings-general",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings",
+      "key": "desktop.channel.unlock.description",
+      "en": "Nightly builds contain changes that have not been fully tested. They may crash, behave unexpectedly, or make sessions and local data incompatible with other versions. Back up important data before switching.",
+      "zh": "每日构建包含未经充分验证的改动，可能出现崩溃、功能异常，以及会话或本地数据与其他版本不兼容的情况。建议先备份重要数据，再切换。",
+      "context": "dsh-client-ui-settings-general",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings",
+      "key": "desktop.channel.unlock.title",
+      "en": "Switch to nightly updates?",
+      "zh": "切换到每日构建更新渠道？",
+      "context": "dsh-client-ui-settings-general",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings",
+      "key": "general.group.data",
+      "en": "Data management",
+      "zh": "数据管理",
+      "context": "dsh-client-ui-settings-general",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings",
+      "key": "general.group.display",
+      "en": "Chat experience",
+      "zh": "会话偏好",
+      "context": "dsh-client-ui-settings-general",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings",
+      "key": "general.group.general",
+      "en": "Preferences",
+      "zh": "常规",
+      "context": "dsh-client-ui-settings-general",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings",
+      "key": "general.group.interaction",
+      "en": "Interaction and shortcuts",
+      "zh": "交互与快捷键",
+      "context": "dsh-client-ui-settings-general",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings",
+      "key": "general.group.notifications",
+      "en": "Notifications",
+      "zh": "通知",
+      "context": "dsh-client-ui-settings-general",
+      "priority": "p3"
+    },
+    {
+      "namespace": "settings",
+      "key": "general.group.updates",
+      "en": "Version and updates",
+      "zh": "版本与更新",
+      "context": "dsh-client-ui-settings-general",
+      "priority": "p3"
+    }
+  ]
+}

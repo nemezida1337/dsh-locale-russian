@@ -1,0 +1,368 @@
+{
+  "id": "p3-026",
+  "namespace": "remoteConnection",
+  "priority": "p3",
+  "count": 45,
+  "items": [
+    {
+      "namespace": "remoteConnection",
+      "key": "addressDescription",
+      "en": "Use the methods below to sign in to DeepSeek Harness on another device.",
+      "zh": "通过以下方式，在其他设备上登录并使用 DeepSeek Harness。",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "addressTitle",
+      "en": "Access address",
+      "zh": "访问地址",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "cancel",
+      "en": "Cancel",
+      "zh": "取消",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "cancelFailed",
+      "en": "Could not confirm cancellation. This code may still work; try cancelling again.",
+      "zh": "无法确认是否已取消，此二维码可能仍然有效，请重试取消",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "cancelling",
+      "en": "Cancelling login code",
+      "zh": "正在取消登录二维码",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "copyFailed",
+      "en": "Could not copy the login link. Check clipboard permissions and try again.",
+      "zh": "无法复制登录链接，请检查剪贴板权限后重试",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "copyLink",
+      "en": "Copy link",
+      "zh": "复制链接",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "createFailed",
+      "en": "Could not confirm code creation. A code may still be valid; creating a new one replaces it.",
+      "zh": "无法确认二维码是否生成，可能仍有有效二维码；生成新二维码会将其替换",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "creating",
+      "en": "Creating login code",
+      "zh": "正在生成登录二维码",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "expired",
+      "en": "This code has expired. Create a new one to sign in.",
+      "zh": "二维码已过期，请生成新二维码登录",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "expires",
+      "en": "Expires in {seconds}s",
+      "zh": "{seconds} 秒后过期",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "generate",
+      "en": "Create QR code",
+      "zh": "生成二维码",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "httpWarning",
+      "en": "HTTP sends login credentials without encryption. Use only on a trusted network.",
+      "zh": "HTTP 会明文传输登录凭据，请仅在可信网络中使用",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "linkCopied",
+      "en": "Link copied",
+      "zh": "链接已复制",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "linkWarning",
+      "en": "This link contains sign-in credentials; anyone who can reach this address can use it to sign in. Send it only to your own devices; do not share it publicly. Restarting the server invalidates the link.",
+      "zh": "此链接包含登录凭据，能访问此地址的人可凭链接登录，请仅发送给自己的设备，勿公开分享；重启服务后链接失效",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "linkWarningTitle",
+      "en": "Keep this login link private",
+      "zh": "请勿公开分享登录链接",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "loadFailed",
+      "en": "Could not load remote connection settings. Try again.",
+      "zh": "无法加载远程连接设置，请重试",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "loading",
+      "en": "Loading remote connection",
+      "zh": "正在加载远程连接",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "pairing.approve",
+      "en": "Approve",
+      "zh": "批准",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "pairing.approved",
+      "en": "Request approved",
+      "zh": "已批准申请",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "pairing.code",
+      "en": "Pairing code",
+      "zh": "配对码",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "pairing.denied",
+      "en": "Request denied",
+      "zh": "已拒绝申请",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "pairing.deny",
+      "en": "Deny",
+      "zh": "拒绝",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "pairing.description",
+      "en": "Open this app on the other device and request pairing. Compare the codes before approving.",
+      "zh": "在另一台设备上打开此应用并申请配对，核对两端配对码后再批准",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "pairing.failed",
+      "en": "Could not confirm your decision. Refresh the list before trying again.",
+      "zh": "无法确认审批结果，请刷新列表后再试",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "pairing.loading",
+      "en": "Loading pairing requests",
+      "zh": "正在加载配对申请",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "pairing.permission",
+      "en": "Approval gives that browser full access to this app, including approving other devices.",
+      "zh": "批准后，该浏览器将获得此应用的完整访问权限，也可以批准其他设备",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "pairing.readFailed",
+      "en": "Could not load requests. Retry to refresh the list.",
+      "zh": "无法加载申请，请重试以刷新列表",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "pairing.retry",
+      "en": "Retry",
+      "zh": "重试",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "pairing.sourceIp",
+      "en": "Source IP",
+      "zh": "来源 IP",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "pairing.sourceIpUnknown",
+      "en": "Unknown",
+      "zh": "未知",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "pairing.title",
+      "en": "Pairing requests",
+      "zh": "配对申请",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "pairing.unavailable",
+      "en": "This request is no longer awaiting approval",
+      "zh": "此申请已不在待审批状态",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "qr",
+      "en": "One-time login QR code",
+      "zh": "一次性登录二维码",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "qrTitle",
+      "en": "QR code login",
+      "zh": "二维码登录",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "regenerate",
+      "en": "Regenerate",
+      "zh": "重新生成",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "replaced",
+      "en": "Another code replaced this one. Create a new code to continue.",
+      "zh": "此二维码已被替换，请生成新二维码继续",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "retry",
+      "en": "Try again",
+      "zh": "重试",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "statusFailed",
+      "en": "Could not confirm this code’s status. It may still work; retry or cancel it.",
+      "zh": "无法确认二维码状态，它可能仍然有效，请重试或取消",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "title",
+      "en": "Remote connection",
+      "zh": "远程连接",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "unreachable-host",
+      "en": "This address cannot be used to sign in from another device; configure a reachable address, such as a LAN address or an already configured public or VPN address.",
+      "zh": "当前地址无法用于跨设备登录。请用另一台设备能访问的地址重新启动服务。\n两台设备在同一局域网时，可用局域网 IP。\n通过 VPN 或公网访问时，可用已开通访问的 VPN 地址或公网 IP。",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "untrusted-host",
+      "en": "Allow this address in the Host’s trusted hosts before using either login method.",
+      "zh": "请先将此访问地址加入 Host 的可信主机配置，才能使用下方的登录方式",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "used",
+      "en": "Code used. Check your phone to confirm sign-in.",
+      "zh": "二维码已使用，请在手机上确认是否已登录",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "warning",
+      "en": "Anyone with this code can sign in until it is used or expires. Keep it private.",
+      "zh": "二维码使用或过期前，持有它的人都可以登录，请勿传播",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteConnection",
+      "key": "warningTitle",
+      "en": "Keep this code private",
+      "zh": "请勿分享登录二维码",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    }
+  ]
+}

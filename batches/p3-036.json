@@ -1,0 +1,56 @@
+{
+  "id": "p3-036",
+  "namespace": "sidebarTerminal",
+  "priority": "p3",
+  "count": 6,
+  "items": [
+    {
+      "namespace": "sidebarTerminal",
+      "key": "handBack.action",
+      "en": "Hand back to agent",
+      "zh": "交还给 Agent",
+      "context": "dsh-client-ui-sidebar-terminal",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarTerminal",
+      "key": "handBack.cancel",
+      "en": "Cancel",
+      "zh": "取消",
+      "context": "dsh-client-ui-sidebar-terminal",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarTerminal",
+      "key": "handBack.close",
+      "en": "Close",
+      "zh": "关闭",
+      "context": "dsh-client-ui-sidebar-terminal",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarTerminal",
+      "key": "handBack.confirmBody",
+      "en": "A program may be running in this terminal. After you hand it back, the agent's input goes straight to that program.",
+      "zh": "终端里可能有程序正在运行。交还后，Agent 的输入会直接发给它。",
+      "context": "dsh-client-ui-sidebar-terminal",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarTerminal",
+      "key": "handBack.confirmTitle",
+      "en": "Hand this terminal back to the agent?",
+      "zh": "把终端交还给 Agent？",
+      "context": "dsh-client-ui-sidebar-terminal",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sidebarTerminal",
+      "key": "handBack.hint",
+      "en": "The agent can type into this terminal again; typing here takes over once more.",
+      "zh": "交还后 Agent 可以继续向这个终端输入；你再次输入会重新接管。",
+      "context": "dsh-client-ui-sidebar-terminal",
+      "priority": "p3"
+    }
+  ]
+}

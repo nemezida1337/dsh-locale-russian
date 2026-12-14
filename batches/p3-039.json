@@ -1,0 +1,24 @@
+{
+  "id": "p3-039",
+  "namespace": "subagent",
+  "priority": "p3",
+  "count": 2,
+  "items": [
+    {
+      "namespace": "subagent",
+      "key": "hover.from",
+      "en": "From: {path}",
+      "zh": "来自：{path}",
+      "context": "dsh-client-ui-subagent",
+      "priority": "p3"
+    },
+    {
+      "namespace": "subagent",
+      "key": "hover.name",
+      "en": "Name: {name}",
+      "zh": "名称：{name}",
+      "context": "dsh-client-ui-subagent",
+      "priority": "p3"
+    }
+  ]
+}

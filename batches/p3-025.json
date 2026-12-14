@@ -1,0 +1,40 @@
+{
+  "id": "p3-025",
+  "namespace": "reference",
+  "priority": "p3",
+  "count": 4,
+  "items": [
+    {
+      "namespace": "reference",
+      "key": "drop.reference",
+      "en": "Reference this session",
+      "zh": "引用此对话",
+      "context": "dsh-client-ui-reference",
+      "priority": "p3"
+    },
+    {
+      "namespace": "reference",
+      "key": "drop.referenceFailed",
+      "en": "Couldn’t reference this session. Try again.",
+      "zh": "无法引用此对话，请重试",
+      "context": "dsh-client-ui-reference",
+      "priority": "p3"
+    },
+    {
+      "namespace": "reference",
+      "key": "menu.addToChat",
+      "en": "Add to chat",
+      "zh": "添加到对话",
+      "context": "dsh-client-ui-reference",
+      "priority": "p3"
+    },
+    {
+      "namespace": "reference",
+      "key": "menu.addToChatFailed",
+      "en": "Couldn’t add file. Return to the chat and try again.",
+      "zh": "无法添加文件，请返回对话后重试",
+      "context": "dsh-client-ui-reference",
+      "priority": "p3"
+    }
+  ]
+}

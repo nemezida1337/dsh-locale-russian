@@ -1,0 +1,272 @@
+{
+  "id": "p3-028",
+  "namespace": "schedule.manager",
+  "priority": "p3",
+  "count": 33,
+  "items": [
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.branchCleanup.description",
+      "en": "List local branches and worktrees whose pull requests merged or closed, and delete them after confirmation.",
+      "zh": "列出 PR 已合并或关闭的本地分支和 worktree，确认后再删。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.branchCleanup.prompt",
+      "en": "Create an automation task named \"Branch and worktree cleanup\": every Friday at 17:00, list local branches and worktrees in the current workspace whose pull requests are merged or closed, and delete them only after I confirm.",
+      "zh": "创建一个名为「分支和 worktree 清理」的自动化任务：每周五 17:00 列出当前工作区里 PR 已合并或关闭的本地分支和 worktree，我确认后再删。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.branchCleanup.schedule",
+      "en": "Fridays at 17:00",
+      "zh": "周五 17:00",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.branchCleanup.title",
+      "en": "Branch and worktree cleanup",
+      "zh": "分支和 worktree 清理",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.dailyBrief.description",
+      "en": "Recent changes in the workspace and what needs follow-up, with what to do first today.",
+      "zh": "汇总工作区最近的变化和待跟进的事，列出今天先做什么。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.dailyBrief.prompt",
+      "en": "Create an automation task named \"Daily brief\": every weekday at 9:00, review the last 24 hours of changes in the current workspace and list what needs my follow-up and what to do first today; when the workspace is a code repository, also cover new commits, pull requests awaiting my review, and failing CI.",
+      "zh": "创建一个名为「每日简报」的自动化任务：每个工作日 9:00 查看当前工作区过去 24 小时的变化，列出需要我跟进的事和今天先做的事；工作区是代码仓库时，也看新提交、待我评审的 PR 和失败的 CI。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.dailyBrief.schedule",
+      "en": "Weekdays at 9:00",
+      "zh": "工作日 9:00",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.dailyBrief.title",
+      "en": "Daily brief",
+      "zh": "每日简报",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.heading",
+      "en": "Recommended",
+      "zh": "推荐",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.issueScan.description",
+      "en": "Sort new issues into bugs, requests, and questions, and flag duplicates and ones that need a reply.",
+      "zh": "把新开的 issue 分成 bug、需求、提问，标出重复的和需要回复的。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.issueScan.prompt",
+      "en": "Create an automation task named \"Issue scan\": every weekday at 10:00, scan new issues in the current workspace repository, sort them into bugs, requests, and questions, and flag duplicates and ones that need my reply. Summarize here only; do not reply on GitHub.",
+      "zh": "创建一个名为「Issue 扫描」的自动化任务：每个工作日 10:00 扫描当前工作区仓库新开的 issue，分成 bug、需求、提问，标出重复的和需要我回复的，只在这里汇总，不在 GitHub 上回复。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.issueScan.schedule",
+      "en": "Weekdays at 10:00",
+      "zh": "工作日 10:00",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.issueScan.title",
+      "en": "Issue scan",
+      "zh": "Issue 扫描",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.pluginCompat.description",
+      "en": "When a new DSH version ships, check whether installed and self-made plugins need changes.",
+      "zh": "DSH 出新版本时，检查已装的插件和自己做的插件要不要改。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.pluginCompat.prompt",
+      "en": "Create an automation task named \"Plugin compatibility check\": every day at 10:00, check whether a new DSH version is available; if so, read its upgrade guide, check whether each non-official or self-made plugin I have installed is affected, and list what to change and how.",
+      "zh": "创建一个名为「插件兼容检查」的自动化任务：每天 10:00 检查 DSH 有没有新版本；有的话读这个版本的升级指引，逐个检查我装的非官方插件和自己做的插件会不会受影响，列出要改的地方和改法。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.pluginCompat.schedule",
+      "en": "Daily at 10:00",
+      "zh": "每天 10:00",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.pluginCompat.title",
+      "en": "Plugin compatibility check",
+      "zh": "插件兼容检查",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.topicTracking.description",
+      "en": "Search for news and new arXiv papers on chosen topics and list the key points.",
+      "zh": "搜索关注主题的新消息和 arXiv 新论文，各列几条要点。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.topicTracking.prompt",
+      "en": "Create an automation task named \"Topic and paper tracking\": every day at 9:00, search for new articles and arXiv papers on the topics I follow and list a few key points for each. Before creating it, ask me for the topics, keywords, and sources.",
+      "zh": "创建一个名为「主题和论文追踪」的自动化任务：每天 9:00 搜索我关注主题的新消息和 arXiv 新论文，各列几条要点。创建前先问我主题、关键词和来源。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.topicTracking.schedule",
+      "en": "Daily at 9:00",
+      "zh": "每天 9:00",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.topicTracking.title",
+      "en": "Topic and paper tracking",
+      "zh": "主题和论文追踪",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.weather.description",
+      "en": "Weather for today and the next three days, with a note when an umbrella or warmer clothes are needed.",
+      "zh": "今天和接下来三天的天气，要带伞或加衣时提一句。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.weather.prompt",
+      "en": "Create an automation task named \"Weather and travel\": every day at 7:30, tell me the weather in my city for today and the next three days, and call out when I should bring an umbrella, dress warmer, or expect travel disruption. Before creating it, ask me for my city.",
+      "zh": "创建一个名为「天气和出行」的自动化任务：每天 7:30 告诉我所在城市今天和接下来三天的天气，要带伞、加衣或出行受影响时单独提一句。创建前先问我城市。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.weather.schedule",
+      "en": "Daily at 7:30",
+      "zh": "每天 7:30",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.weather.title",
+      "en": "Weather and travel",
+      "zh": "天气和出行",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.weeklyReview.description",
+      "en": "Your work in the workspace this week, with loose ends and what to do first next week.",
+      "zh": "回顾自己这周在工作区做的事，列出没收尾的事和下周先做什么。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.weeklyReview.prompt",
+      "en": "Create an automation task named \"Weekly review\": every Friday at 16:00, review what I did in the current workspace this week and list what is still unfinished and what to do first next week; when the workspace is a code repository, look only at my commits this week and the pull requests I opened that were merged this week or are still open. Summarize here only; do not change files in the workspace.",
+      "zh": "创建一个名为「每周回顾」的自动化任务：每周五 16:00 回顾我这一周在当前工作区做了什么，列出还没收尾的事和下周先做的事；工作区是代码仓库时，只看我这周的提交，以及我提的、这周合入或还开着的 PR。只在这里汇总，不改工作区里的文件。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.weeklyReview.schedule",
+      "en": "Fridays at 16:00",
+      "zh": "周五 16:00",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.weeklyReview.title",
+      "en": "Weekly review",
+      "zh": "每周回顾",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.workout.description",
+      "en": "Plan next week's workouts around your goals and training days.",
+      "zh": "按目标和每周能练的日子排好下周的运动计划。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.workout.prompt",
+      "en": "Create an automation task named \"Weekly workout plan\": every Sunday at 20:00, plan my workouts for next week around my goals and the days I can train, without asking me anything when it runs. Before creating it, ask me about my goals, how many days a week I can train, which days I am free, and where I train.",
+      "zh": "创建一个名为「一周运动计划」的自动化任务：每周日 20:00 按我的目标和每周能练的日子排好下周的运动计划，运行时不再问我。创建前先问我目标、每周能练几天、哪几天有空、在哪练。",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.workout.schedule",
+      "en": "Sundays at 20:00",
+      "zh": "周日 20:00",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    },
+    {
+      "namespace": "schedule.manager",
+      "key": "recommend.workout.title",
+      "en": "Weekly workout plan",
+      "zh": "一周运动计划",
+      "context": "dsh-client-ui-schedule",
+      "priority": "p3"
+    }
+  ]
+}

@@ -1,0 +1,674 @@
+{
+  "id": "p3-041",
+  "namespace": "timeline",
+  "priority": "p3",
+  "count": 83,
+  "items": [
+    {
+      "namespace": "timeline",
+      "key": "priorityP2",
+      "en": "Medium",
+      "zh": "中",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "priorityP3",
+      "en": "Low",
+      "zh": "低",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "prioritySaveFailed",
+      "en": "Could not confirm the priority change. Check the current value before retrying.",
+      "zh": "未能确认优先级是否保存，请先检查当前值再重试",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "progress",
+      "en": "Progress",
+      "zh": "进度",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "progressDecimals",
+      "en": "Progress decimal places",
+      "zh": "进度小数位数",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "progressDecimalsHint",
+      "en": "Sets the number of decimal places shown for progress.",
+      "zh": "设置进度显示的小数位数",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "progressReports",
+      "en": "Timed reports",
+      "zh": "定时报告",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "prompt",
+      "en": "Report instructions",
+      "zh": "报告要求",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "remaining",
+      "en": "Remaining",
+      "zh": "剩余时间",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "reminderHint",
+      "en": "Reminds the agent after this many consecutive steps in a turn without a successful task update.",
+      "zh": "智能体在同一轮中连续这么多步未成功更新任务时，会收到更新提醒",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "reminderIterations",
+      "en": "Task update reminder",
+      "zh": "提醒智能体更新进度",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "removeDraftTree",
+      "en": "Remove imported task tree",
+      "zh": "移除导入的任务树",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "removeLevel",
+      "en": "Delete level",
+      "zh": "删除层级",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "replaceTodo",
+      "en": "Replace Todo tools (recommended)",
+      "zh": "替代待办清单（推荐）",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "replaceTodoHint",
+      "en": "Uses Timeline task trees in place of Todo tools in this profile.",
+      "zh": "在当前配置的会话中，用时间线任务树替代待办工具",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "reportProgress",
+      "en": "Progress",
+      "zh": "进展",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "reports",
+      "en": "Reports",
+      "zh": "报告",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "reportsDisabled",
+      "en": "Timed reports are off. Turn them on in Timeline settings on the plugin page.",
+      "zh": "定时报告已关闭，可在插件详情页的时间线设置里重新开启",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "reportsEnabled",
+      "en": "Generate timed reports",
+      "zh": "生成定时报告",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "reportsEnabledHint",
+      "en": "Reports are written in the background by the session’s model and use extra tokens. Saved reports stay available when this is off.",
+      "zh": "开启后会用当前会话的模型在后台额外生成报告，会消耗额度。关闭后仍可查看已生成的报告",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "resetLevelHint",
+      "en": "Clear this level’s extra instructions and keep the global prompt.",
+      "zh": "清除这一层的附加要求，保留所有层级的要求",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "resetPrompt",
+      "en": "Restore default",
+      "zh": "恢复默认",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "resumePending",
+      "en": "Continue requested",
+      "zh": "等待继续确认",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "resumePlan",
+      "en": "Request continue for this plan",
+      "zh": "请求继续此任务树",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "resumeRequest",
+      "en": "Continue the selected work, preserving progress. Check blocked dependencies and activate an eligible leaf before working.",
+      "zh": "继续所选范围内的任务，保留进度。先检查阻塞依赖，再将可执行叶任务设为进行中。",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "resumeTask",
+      "en": "Request continue",
+      "zh": "请求继续",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "retired",
+      "en": "Removed from plan",
+      "zh": "已移出计划",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "retryPause",
+      "en": "Request pause again",
+      "zh": "再次请求暂停",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "retryResume",
+      "en": "Request continue again",
+      "zh": "再次请求继续",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "returnNow",
+      "en": "Back to now",
+      "zh": "回到现在",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "returnNowNewReports",
+      "en": "New reports · Back to now",
+      "zh": "有新报告 · 回到现在",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "rollup",
+      "en": "Report",
+      "zh": "报告",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "rollupPromptHint",
+      "en": "Optional additions to the global prompt. The first level uses task context; higher levels use child summaries.",
+      "zh": "可选。第 1 层根据对话内容写报告，更高层根据下一层的报告写",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "save",
+      "en": "Save changes",
+      "zh": "保存更改",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "saveAnnotation",
+      "en": "Send to agent",
+      "zh": "发送给智能体",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "saveFailed",
+      "en": "Could not save. Your draft is kept. Reload accepted values with Discard, then retry.",
+      "zh": "保存失败，改动还在。可点「放弃更改」载入当前生效的设置后重试",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "saved",
+      "en": "Saved",
+      "zh": "已保存",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "savedPeriod",
+      "en": "Interval at the time",
+      "zh": "当时的报告间隔",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "saving",
+      "en": "Saving…",
+      "zh": "正在保存…",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "scrollHint",
+      "en": "Time runs down, newest first · Scroll for earlier reports · Ctrl/⌘ + scroll to zoom",
+      "zh": "竖轴是时间，越往下越早 · 滚动查看更早的报告 · 按住 Ctrl/⌘ 滚动可缩放",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "segmentedProgress",
+      "en": "Segmented progress bar",
+      "zh": "分段进度条",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "segmentedProgressHint",
+      "en": "Shows completed, active, pending and blocked work as separate parts of the progress bar.",
+      "zh": "在进度条中分别显示已完成、进行中、待开始和已阻塞的工作",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "selectReport",
+      "en": "Select a report to read its summary and explore included intervals.",
+      "zh": "选择报告查看摘要，并逐层查看所含的时间段",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "sendingTaskRequest",
+      "en": "Sending request…",
+      "zh": "正在发送请求…",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "settings",
+      "en": "Timeline settings",
+      "zh": "时间线设置",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "settingsReadOnly",
+      "en": "This profile’s configuration is read only.",
+      "zh": "当前配置为只读",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "settingsUnavailable",
+      "en": "Timeline settings are unavailable. Enable the plugin, then reconnect.",
+      "zh": "时间线设置不可用，请启用插件后重新连接",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "showReport",
+      "en": "Show report",
+      "zh": "展开报告",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "showShort",
+      "en": "Show",
+      "zh": "展开",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskCompleted",
+      "en": "Completed",
+      "zh": "已完成",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskControls",
+      "en": "Work controls",
+      "zh": "工作控制",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskControlsHint",
+      "en": "Handled after the current step.",
+      "zh": "智能体完成当前步骤后处理",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskCount",
+      "en": "Tasks: {count}",
+      "zh": "任务数：{count}",
+      "context": "dsh-timeline",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskHistory",
+      "en": "Change history",
+      "zh": "更改记录",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskPrompt",
+      "en": "Task writing guidance",
+      "zh": "任务编写提示词",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskPromptHint",
+      "en": "Controls task titles, descriptions and detailed progress through the task-writing tool description.",
+      "zh": "智能体写任务标题、说明和进展时会参考这段要求",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskRequestFailed",
+      "en": "Could not confirm the request. Check the conversation before retrying.",
+      "zh": "未能确认请求是否发送，请先检查对话再重试",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskRequestUnavailable",
+      "en": "This conversation is unavailable. Reopen it before sending a task request.",
+      "zh": "此对话不可用，请重新打开后再发送任务请求",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskTarget",
+      "en": "Task",
+      "zh": "任务",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskTracking",
+      "en": "Task tracking",
+      "zh": "任务跟踪",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskTreeChoice",
+      "en": "Select a task tree",
+      "zh": "选择任务树",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskUpdate",
+      "en": "Update task progress",
+      "zh": "更新任务进展",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskUpdateFailed",
+      "en": "Task update not confirmed",
+      "zh": "任务更新未确认",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskUpdateGap",
+      "en": "{duration} since the last task tree update",
+      "zh": "距离上次更新任务树 {duration}",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskUpdateMore",
+      "en": "Open task tree · {count} more changes",
+      "zh": "打开任务树 · 另有 {count} 项更新",
+      "context": "dsh-timeline",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "timeline",
+      "key": "taskUpdatePending",
+      "en": "Saving task progress…",
+      "zh": "正在保存任务进展…",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "tasks",
+      "en": "Task Tree",
+      "zh": "任务树",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "time",
+      "en": "Time",
+      "zh": "时间",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "title",
+      "en": "Timeline",
+      "zh": "时间线",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "toolCalls",
+      "en": "tool calls",
+      "zh": "次工具调用",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "treeActions",
+      "en": "Task tree actions",
+      "zh": "任务树操作",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "treeIdleRequired",
+      "en": "Wait for the current turn to finish, or stop it first.",
+      "zh": "请等这一轮结束，或先停止生成",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "treeNotifyUnknown",
+      "en": "The tree change was saved. Check the conversation before sending another request.",
+      "zh": "任务树的更改已保存，但没能确认智能体是否收到通知",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "treeTransferFailed",
+      "en": "Could not confirm this change. Check the task tree before retrying.",
+      "zh": "未能确认更改。请检查任务树后再重试",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "treeUnavailable",
+      "en": "This task tree is unavailable.",
+      "zh": "此任务树已不可用",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "uncertainties",
+      "en": "Open questions",
+      "zh": "待定事项",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "underSecond",
+      "en": "<1s",
+      "zh": "不到 1 秒",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "unit",
+      "en": "Unit",
+      "zh": "单位",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "unknown",
+      "en": "Unknown",
+      "zh": "未知",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "unsaved",
+      "en": "Unsaved changes",
+      "zh": "有未保存的更改",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "upToDate",
+      "en": "All changes saved",
+      "zh": "设置已是最新",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "userActions",
+      "en": "Things you can do",
+      "zh": "你可以做的事",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    },
+    {
+      "namespace": "timeline",
+      "key": "weightHint",
+      "en": "Relative effort among sibling tasks. The agent sets it; progress is computed from it.",
+      "zh": "同一父任务下各任务的相对工作量，由智能体设定，用来计算进度",
+      "context": "dsh-timeline",
+      "priority": "p3"
+    }
+  ]
+}

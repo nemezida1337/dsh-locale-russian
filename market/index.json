@@ -73,17 +73,17 @@
         ]
       },
       "dist-tags": {
-        "latest": "0.26.2"
+        "latest": "0.27.0"
       },
       "versions": [
         {
-          "version": "0.26.2",
-          "publishTimestamp": 1796022553,
+          "version": "0.27.0",
+          "publishTimestamp": 1797231815,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": "^0.1.5-rc.1 || ^0.2.1-rc.2 || ^0.2.2-alpha.2"
+            "dsh": "^0.1.5-rc.1 || ^0.2.1-rc.2 || ^0.2.2-alpha.2 || ^0.3.0-rc.1"
           }
         }
       ]

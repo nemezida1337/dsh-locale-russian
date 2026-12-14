@@ -144,8 +144,8 @@ check(/maxDurationSeconds:\s*300/.test(bundlePatch), 'bundle patch raises the di
 check(/maxAudioBytes:\s*10485760/.test(bundlePatch), 'bundle patch raises the audio size limit with the duration')
 check(typeof plugin.apply === 'function', 'apply is exported')
 check(
-  typeof manifest.engines?.dsh === 'string' && manifest.engines.dsh.includes('0.2.2-alpha'),
-  'engines.dsh covers the verified 0.2.2 prerelease line',
+  typeof manifest.engines?.dsh === 'string' && manifest.engines.dsh.includes('0.3.0-rc'),
+  'engines.dsh covers the verified 0.3.0 prerelease line',
 )
 check(Array.isArray(plugin.inject) && plugin.inject.includes('locale'), 'inject declares the locale service')
 

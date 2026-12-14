@@ -1,0 +1,322 @@
+{
+  "id": "p3-030",
+  "namespace": "sessionPanel",
+  "priority": "p3",
+  "count": 38,
+  "items": [
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.badge.total",
+      "en": "{count} total",
+      "zh": "共 {count} 项",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.duration.days",
+      "en": "{days}d {hours}h",
+      "zh": "{days}天{hours}小时",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.duration.hours",
+      "en": "{hours}h {minutes}m",
+      "zh": "{hours}小时{minutes}分",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.duration.minutes",
+      "en": "{minutes}m {seconds}s",
+      "zh": "{minutes}分{seconds}秒",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.duration.seconds",
+      "en": "{seconds}s",
+      "zh": "{seconds}秒",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.fold.less",
+      "en": "Collapse",
+      "zh": "收起",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.fold.more",
+      "en": "Expand",
+      "zh": "展开",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.fold.name",
+      "en": "{label} ({section})",
+      "zh": "{label}（{section}）",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.relative.days",
+      "en": "{n}d ago",
+      "zh": "{n}天前",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.relative.hours",
+      "en": "{n}h ago",
+      "zh": "{n}小时前",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.relative.minutes",
+      "en": "{n}m ago",
+      "zh": "{n}分钟前",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.relative.months",
+      "en": "{n}mo ago",
+      "zh": "{n}个月前",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.relative.now",
+      "en": "now",
+      "zh": "刚刚",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.relative.years",
+      "en": "{n}y ago",
+      "zh": "{n}年前",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.status.attention",
+      "en": "Action required",
+      "zh": "需要处理",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.status.canceled",
+      "en": "Canceled",
+      "zh": "已取消",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.status.done",
+      "en": "Done",
+      "zh": "已完成",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.status.failed",
+      "en": "Failed",
+      "zh": "失败",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.status.inactive",
+      "en": "Inactive",
+      "zh": "未运行",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.status.running",
+      "en": "Running",
+      "zh": "运行中",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.status.waiting",
+      "en": "Waiting",
+      "zh": "等待中",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.stop",
+      "en": "Stop",
+      "zh": "停止",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.stop.aria",
+      "en": "Stop {label}",
+      "zh": "停止 {label}",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.stop.confirm",
+      "en": "Click again to stop",
+      "zh": "再次点击停止",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.stop.failed",
+      "en": "Could not stop",
+      "zh": "无法停止",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.stop.stopping",
+      "en": "Stopping",
+      "zh": "正在停止",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.tokens.million",
+      "en": "{value}M",
+      "zh": "{value}M",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.tokens.thousand",
+      "en": "{value}K",
+      "zh": "{value}K",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "activity.tokens.total",
+      "en": "{value} tok",
+      "zh": "{value} tok",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "island.part",
+      "en": "{title} {count}",
+      "zh": "{title} {count}",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "island.separator",
+      "en": ", ",
+      "zh": "，",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "panel.name",
+      "en": "Session panel",
+      "zh": "会话面板",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "project.actions",
+      "en": "Working folder actions",
+      "zh": "工作目录操作",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "project.label",
+      "en": "Working folder",
+      "zh": "工作目录",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "section.environment",
+      "en": "Environment",
+      "zh": "环境",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "toggle.hide",
+      "en": "Hide session panel",
+      "zh": "隐藏会话面板",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "toggle.show",
+      "en": "Show session panel",
+      "zh": "显示会话面板",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    },
+    {
+      "namespace": "sessionPanel",
+      "key": "toggle.unavailable",
+      "en": "Switch to the Chat view to show the session panel",
+      "zh": "切换到「对话」视图后可显示会话面板",
+      "context": "dsh-client-ui-session-panel",
+      "priority": "p3"
+    }
+  ]
+}

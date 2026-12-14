@@ -1,0 +1,354 @@
+{
+  "id": "p3-037",
+  "namespace": "slotInspector",
+  "priority": "p3",
+  "count": 43,
+  "items": [
+    {
+      "namespace": "slotInspector",
+      "key": "action.boxes",
+      "en": "Show all slot bounds",
+      "zh": "显示全部 Slot 边框",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "action.pick",
+      "en": "Select a slot in the page",
+      "zh": "在页面中选择 Slot",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "action.reveal",
+      "en": "Scroll to and highlight this DOM occurrence",
+      "zh": "定位并高亮该 DOM 实例",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.active",
+      "en": "Active",
+      "zh": "生效",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.children",
+      "en": "Child slots",
+      "zh": "子 Slot",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.declaration",
+      "en": "Declaration",
+      "zh": "声明",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.declaredBy",
+      "en": "Declared by",
+      "zh": "声明者",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.dom",
+      "en": "DOM",
+      "zh": "DOM",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.empty",
+      "en": "Select a slot or factory in the tree or the page to inspect it.",
+      "zh": "在树或页面中选择一个 Slot 或 Factory 查看属性。",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.entry",
+      "en": "Entry",
+      "zh": "注册项",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.factory",
+      "en": "Factory",
+      "zh": "Factory",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.id",
+      "en": "ID",
+      "zh": "ID",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.key",
+      "en": "Key",
+      "zh": "键",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.kind",
+      "en": "Kind",
+      "zh": "类型",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.module",
+      "en": "Module",
+      "zh": "模块",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.noEntry",
+      "en": "No rendered registration",
+      "zh": "没有渲染出的注册项",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.noOccupants",
+      "en": "No registrations",
+      "zh": "没有注册项",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.notRendered",
+      "en": "No rendered DOM occurrence",
+      "zh": "没有渲染出的 DOM 实例",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.occupants",
+      "en": "Occupants",
+      "zh": "占用项",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.order",
+      "en": "order",
+      "zh": "顺序",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.ownerModule",
+      "en": "Render owner",
+      "zh": "渲染来源",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.plugin",
+      "en": "Plugin",
+      "zh": "插件",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.priority",
+      "en": "priority",
+      "zh": "优先级",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.registrant",
+      "en": "Registrant",
+      "zh": "注册者",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.renderProps",
+      "en": "Render props",
+      "zh": "渲染 Props",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.runtimeUnavailable",
+      "en": "Runtime data is unavailable for this DOM occurrence",
+      "zh": "无法读取这个 DOM 实例的运行时数据",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.scope",
+      "en": "Scope",
+      "zh": "作用域",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.shadowed",
+      "en": "Shadowed",
+      "zh": "被遮蔽",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.slot",
+      "en": "Slot",
+      "zh": "Slot",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "details.title",
+      "en": "Properties",
+      "zh": "属性",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "picker.instructions",
+      "en": "Move over the page and click a slot; Esc cancels.",
+      "zh": "在页面上移动并点击选择 Slot；Esc 取消",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "status.notMounted",
+      "en": "This slot renders no DOM occurrence.",
+      "zh": "这个 Slot 当前没有渲染到页面",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "tab.title",
+      "en": "Slots",
+      "zh": "插槽",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "tree.collapse",
+      "en": "Collapse",
+      "zh": "收起",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "tree.empty",
+      "en": "No slots",
+      "zh": "没有 Slot",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "tree.expand",
+      "en": "Expand",
+      "zh": "展开",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "tree.factory",
+      "en": "Factory",
+      "zh": "Factory",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "tree.instancesShort",
+      "en": "inst",
+      "zh": "实例",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "tree.instancesTitle",
+      "en": "Instances: {count}",
+      "zh": "实例：{count}",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "tree.label",
+      "en": "Slot tree",
+      "zh": "Slot 树",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "tree.registeredShort",
+      "en": "reg",
+      "zh": "注册",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "tree.registeredTitle",
+      "en": "Registered entries: {count}",
+      "zh": "已注册项：{count}",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3",
+      "plural": true
+    },
+    {
+      "namespace": "slotInspector",
+      "key": "tree.resize",
+      "en": "Resize the tree and properties panes",
+      "zh": "调整树与属性面板宽度",
+      "context": "dsh-client-ui-slot-inspector",
+      "priority": "p3"
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "id": "p3-027",
+  "namespace": "remoteDevices",
+  "priority": "p3",
+  "count": 33,
+  "items": [
+    {
+      "namespace": "remoteDevices",
+      "key": "actionFor",
+      "en": "{action} on {name}",
+      "zh": "{action}：{name}",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "browser",
+      "en": "Browser",
+      "zh": "浏览器",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "browserOnPlatform",
+      "en": "{browser} on {platform}",
+      "zh": "{platform} 上的 {browser}",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "confirm.logout",
+      "en": "Sign out on {name}?",
+      "zh": "退出 {name} 的登录？",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "current",
+      "en": "This device",
+      "zh": "当前设备",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "desktop",
+      "en": "Desktop client",
+      "zh": "桌面客户端",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "disconnected",
+      "en": "Offline",
+      "zh": "离线",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "impact.logout",
+      "en": "This device will need to sign in again to connect.",
+      "zh": "退出成功后，需要重新登录才能在该设备上访问",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "kindOnPlatform",
+      "en": "{kind} on {platform}",
+      "zh": "{platform} {kind}",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "list",
+      "en": "Devices",
+      "zh": "设备列表",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "live",
+      "en": "Online",
+      "zh": "在线",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "loadFailed",
+      "en": "Could not load devices",
+      "zh": "无法加载设备列表",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "loading",
+      "en": "Loading devices",
+      "zh": "正在加载设备列表",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "logout",
+      "en": "Sign out",
+      "zh": "退出登录",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "logout.completed",
+      "en": "Signed out associated sessions on {name}",
+      "zh": "已退出 {name} 的相关登录",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "logout.current-device",
+      "en": "Use another device to sign out {name}",
+      "zh": "请在另一台设备上退出 {name} 的登录",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "logout.device-required",
+      "en": "This browser must be recognized before it can sign out {name}",
+      "zh": "识别出当前浏览器后才能退出 {name} 的登录",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "logout.failed",
+      "en": "Could not sign out all sessions on {name}",
+      "zh": "未能完成 {name} 的退出登录",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "logout.in-progress",
+      "en": "Sign-out is already in progress on {name}",
+      "zh": "{name} 正在退出登录",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "logout.no-known-issuer",
+      "en": "No associated sign-ins were found for {name}",
+      "zh": "未找到 {name} 的相关登录",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "logout.not-found",
+      "en": "{name} is no longer in the device list",
+      "zh": "{name} 已不在设备列表中",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "logout.partial",
+      "en": "Only some sessions on {name} were signed out",
+      "zh": "{name} 的部分登录已退出，其他登录未能确认",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "logout.unknown",
+      "en": "Could not confirm sign-out on {name}",
+      "zh": "无法确认 {name} 的退出结果",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "logout.unsupported",
+      "en": "{name} does not support remote sign-out",
+      "zh": "{name} 不支持远程退出登录",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "order",
+      "en": "Known current device first, then by most recent sign-in. Devices with no recorded sign-in appear last.",
+      "zh": "已确认的当前设备排在首位，其余按最近登录时间排列，无记录的设备排在最后",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "pairing",
+      "en": "Pairing",
+      "zh": "配对中",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "phone",
+      "en": "Mobile device",
+      "zh": "移动设备",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "recent",
+      "en": "Last sign-in",
+      "zh": "最近登录",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "reload",
+      "en": "Reload",
+      "zh": "重新加载",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "title",
+      "en": "Device management",
+      "zh": "设备管理",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "unknownDevice",
+      "en": "Unknown device",
+      "zh": "未知设备",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "unknownPresence",
+      "en": "Connection unknown",
+      "zh": "连接状态未知",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    },
+    {
+      "namespace": "remoteDevices",
+      "key": "waitingForConnection",
+      "en": "Waiting for connection",
+      "zh": "等待连接",
+      "context": "dsh-client-remote-connection",
+      "priority": "p3"
+    }
+  ]
+}
