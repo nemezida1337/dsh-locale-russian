@@ -6,7 +6,7 @@ set -eu
 DSH_HOME="${DSH_HOME:-$HOME/.dsh}"
 BIN_DIR="$DSH_HOME/bin"
 MODEL_DIR="${GIGASTT_MODEL_DIR:-$HOME/.gigastt/models}"
-GIGASTT_VERSION="${GIGASTT_VERSION:-2.22.0}"
+GIGASTT_VERSION="${GIGASTT_VERSION:-2.23.0}"
 
 case "$(uname -s)-$(uname -m)" in
   Darwin-arm64) ASSET="gigastt-${GIGASTT_VERSION}-aarch64-apple-darwin.tar.gz" ;;

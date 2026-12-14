@@ -54,7 +54,7 @@ const PROVIDER_NAME = 'GigaAM v3 (локально, RU)'
 const LANGUAGES = ['auto']
 
 /** Engine release used when the binary is missing: downloaded on demand. */
-const ENGINE_VERSION = '2.22.0'
+const ENGINE_VERSION = '2.23.0'
 const ENGINE_RELEASE_BASE = 'https://github.com/ekhodzitsky/gigastt/releases/download'
 /** Platform targets published by the engine release, with the binary name inside. */
 const ENGINE_TARGETS = {

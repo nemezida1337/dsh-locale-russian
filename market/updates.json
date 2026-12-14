@@ -1,7 +1,24 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-14T07:03:32.753Z",
+  "generatedAt": "2026-12-14T23:40:26.438Z",
   "versions": [
+    {
+      "version": "0.27.1",
+      "date": "2026-12-15",
+      "critical": false,
+      "requiresRestart": true,
+      "changelogUrl": "https://github.com/nemezida1337/dsh-locale-russian/releases/tag/v0.27.1",
+      "notes": {
+        "ru": {
+          "new": [
+            "Скачиваемый движок обновлён до 2.23.0 (вышел 29 ноября). На macOS/Windows/Linux arm64 он работает с прежней моделью GigaAM v3 e2e_rnnt INT8 — качество и поведение v3 не менялись.",
+            "GigaAM v4 не берём: в 2.23.0 это только FP32-модели под Linux x86-64 с отдельным runtime oneMKL (4 модели, 8 МБ – 3,1 ГБ, без INT8 и без сборок под macOS). Для нашего macOS-приложения их нет; появится INT8/другие платформы — вернёмся.",
+            "Проверено на macOS: установка 2.23.0 нашим installEngine, запуск, распознавание реального сэмпла через провайдер — «Проверка связи 1, 2, 3.».",
+            "Whisper.cpp: вышла 1.9.6 (23 ноября), но в ней только изменения CUDA/Vulkan/SYCL/CPU-ядер общего характера — на macOS-распознавание не влияет; оставляем 1.9.5 и модель ggml-large-v3-turbo-q5_0 (новых Whisper-моделей нет)."
+          ]
+        }
+      }
+    },
     {
       "version": "0.27.0",
       "date": "2026-12-14",

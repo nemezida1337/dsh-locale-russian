@@ -374,6 +374,13 @@
     },
     {
       "version": "0.27.0",
+      "date": "2026-12-14T10:06:53+03:00",
+      "strings": 4509,
+      "namespaces": 79,
+      "pluginDescriptions": 590
+    },
+    {
+      "version": "0.27.1",
       "date": "2026-12-14",
       "strings": 4509,
       "namespaces": 79,
