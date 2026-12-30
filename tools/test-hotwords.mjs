@@ -566,8 +566,14 @@ console.log('движок читает словарь файлом и перез
   await new Promise((resolve) => setTimeout(resolve, 20))
   // Изменяем словарь и ждём фоновый перезапуск — без новой диктовки.
   writeFileSync(file, '# Hotwords\nDeepSeek Harness\n\n# === личный словарь (dsh-locale-russian) ===\nconfigHotwords\nНовоеСлово\n# === /личный словарь ===\n')
-  await new Promise((resolve) => setTimeout(resolve, 250))
-  const background = readFileSync(argsFile, 'utf8').trim().split('\n')
+  // Фоновый перезапуск занимает разное время на загруженной машине — ждём
+  // появления второй строки в логе, а не фиксированные 250 мс.
+  let background = []
+  for (let attempt = 0; attempt < 30; attempt += 1) {
+    await new Promise((resolve) => setTimeout(resolve, 100))
+    background = readFileSync(argsFile, 'utf8').trim().split('\n')
+    if (background.length >= 2) break
+  }
   check('движок перезапущен в фоне без диктовки', background.length >= 2, String(background.length))
   const second = await provider.transcribe({ audio: wav }, AbortSignal.timeout(30_000))
   check('после изменения словаря распознавание работает', second.text === 'Проверка GitHub и Forge', second.text)
